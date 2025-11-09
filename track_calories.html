@@ -1,0 +1,262 @@
+{% extends "layout.html" %}
+
+{% block extra_css %}
+<style>
+  :root {
+    --emerald-400: #34d399;
+    --emerald-500: #10b981;
+    --emerald-600: #059669;
+    --green-600: #16a34a;
+    --bg-light: #f0fdf4;
+    --border-light: #bbf7d0;
+    --text-dark: #064e3b;
+  }
+
+  body {
+    background: linear-gradient(135deg, var(--bg-light), #dcfce7);
+    font-family: "Inter", sans-serif;
+    color: var(--text-dark);
+  }
+
+  .tracker-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 90px);
+    padding: 30px 15px;
+  }
+
+  .content-area {
+    width: 100%;
+    max-width: 1100px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 6px 30px rgba(16, 185, 129, 0.12);
+    padding: 40px;
+    border: 1px solid var(--border-light);
+  }
+
+  h3, h5 {
+    color: var(--green-600);
+    font-weight: 700;
+  }
+
+  /* 🌿 Dropzone */
+  #drop-area {
+    border: 2px dashed var(--emerald-500);
+    border-radius: 14px;
+    padding: 30px;
+    text-align: center;
+    color: var(--emerald-600);
+    background-color: #f9fffa;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+  }
+
+  #drop-area.highlight {
+    background-color: #ecfdf5;
+    border-color: var(--green-600);
+    transform: scale(1.01);
+  }
+
+  #drop-area img {
+    max-width: 120px;
+    max-height: 120px;
+    border-radius: 12px;
+    margin-top: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  .button {
+    background: linear-gradient(90deg, var(--emerald-500), var(--green-600));
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 18px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+
+  .button:hover {
+    background: linear-gradient(90deg, var(--green-600), var(--emerald-500));
+  }
+
+  /* 🌿 Form & Progress styles */
+  .add-food-form button {
+    background: linear-gradient(90deg, var(--emerald-500), var(--green-600));
+    color: white;
+  }
+
+  .progress {
+    height: 18px;
+    border-radius: 10px;
+    background-color: #d1fae5;
+  }
+
+  .progress-bar {
+    background: linear-gradient(90deg, var(--emerald-500), var(--green-600));
+    transition: width 1s ease;
+  }
+</style>
+{% endblock %}
+
+{% block body %}
+<div class="tracker-wrapper">
+  <div class="content-area">
+    <h3 class="fw-bold text-success mb-4 text-center">📸 Calorie Tracker with Image Upload</h3>
+
+    <!-- 🌿 Calorie Progress -->
+    <div class="card mb-4">
+      <h5>🔥 Today's Calorie Progress</h5>
+      <div class="d-flex justify-content-between flex-wrap mb-2">
+        <span>Consumed: <strong>{{ consumed }}</strong> kcal</span>
+        <span>Goal: <strong>{{ goal_calories }}</strong> kcal</span>
+        <span>Remaining: <strong>{{ remaining }}</strong> kcal</span>
+      </div>
+      <div class="progress mb-2">
+        <div class="progress-bar" style="width: {{ percent }}%"></div>
+      </div>
+      <small class="text-muted">You’ve consumed {{ percent }}% of your daily goal.</small>
+    </div>
+
+    <!-- 🌿 Image Upload Section -->
+    <h5 class="fw-bold text-success">📷 Drop or Upload Your Food Image</h5>
+    <div id="drop-area">
+      <p>Drag & Drop an image or click below</p>
+      <input type="file" id="fileElem" accept="image/*" style="display:none;">
+      <label class="button" for="fileElem">Select Image</label>
+      <div id="gallery"></div>
+      <p id="image-status" class="text-muted mt-2"></p>
+    </div>
+
+    <!-- 🌿 Add Food -->
+    <div class="card add-food-form mb-4">
+      <h5>➕ Add Food Manually / AI Detected</h5>
+      <form method="POST" action="/add_food">
+        <div class="row g-3 align-items-center">
+          <div class="col-md-6">
+            <input type="text" id="food_name" name="food_name" class="form-control" placeholder="Enter or wait for AI..." required>
+          </div>
+          <div class="col-md-3">
+            <input type="number" id="calories" name="calories" step="any" class="form-control" placeholder="Calories">
+          </div>
+          <div class="col-md-2 d-flex align-items-center">
+            <button type="button" class="btn btn-outline-success me-2" onclick="getCalories()">Get Calories</button>
+            <div id="loading-spinner" class="spinner-border text-success" style="display:none; width:1.5rem; height:1.5rem;"></div>
+          </div>
+          <div class="col-md-1">
+            <button type="submit" class="btn btn-success w-100">Add</button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <!-- 🌿 Logs -->
+    {% if logs %}
+    <div class="card">
+      <h5 class="fw-bold text-success mb-3">🍽 Foods Logged Today</h5>
+      <table class="table table-borderless">
+        <thead>
+          <tr><th>Food</th><th>Calories</th><th>Date</th></tr>
+        </thead>
+        <tbody>
+          {% for log in logs %}
+          <tr><td>{{ log.food_name }}</td><td>{{ log.calories }}</td><td>{{ log.date_logged }}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% endif %}
+  </div>
+</div>
+
+<script>
+/* 🌿 IMAGE HANDLING */
+const dropArea = document.getElementById("drop-area");
+const fileElem = document.getElementById("fileElem");
+const gallery = document.getElementById("gallery");
+const statusText = document.getElementById("image-status");
+
+["dragenter","dragover","dragleave","drop"].forEach(eName => {
+  dropArea.addEventListener(eName, e => { e.preventDefault(); e.stopPropagation(); });
+});
+["dragenter","dragover"].forEach(() => dropArea.classList.add("highlight"));
+["dragleave","drop"].forEach(() => dropArea.classList.remove("highlight"));
+
+dropArea.addEventListener("drop", e => handleFiles(e.dataTransfer.files));
+fileElem.addEventListener("change", e => handleFiles(e.target.files));
+
+function handleFiles(files) {
+  const file = files[0];
+  if (!file || !file.type.startsWith("image/")) return;
+  previewFile(file);
+  uploadImage(file);
+}
+
+function previewFile(file) {
+  gallery.innerHTML = "";
+  const reader = new FileReader();
+  reader.onload = e => {
+    const img = document.createElement("img");
+    img.src = e.target.result;
+    gallery.appendChild(img);
+  };
+  reader.readAsDataURL(file);
+}
+
+async function uploadImage(file) {
+  statusText.textContent = "🔍 Analyzing image...";
+  const formData = new FormData();
+  formData.append("image", file);
+  try {
+    const res = await fetch("/analyze_image", { method: "POST", body: formData });
+    const data = await res.json();
+    if (data.success) {
+      document.getElementById("food_name").value = data.food_name;
+      document.getElementById("calories").value = data.calories;
+      statusText.textContent = `✅ Detected: ${data.food_name} (${data.calories} kcal)`;
+    } else {
+      statusText.textContent = "⚠️ Couldn't recognize food. Try again.";
+    }
+  } catch {
+    statusText.textContent = "❌ Upload failed. Check connection.";
+  }
+}
+
+/* 🌿 TEXT-BASED CALORIE FETCH */
+async function getCalories() {
+  const food = document.getElementById("food_name").value.trim();
+  const spinner = document.getElementById("loading-spinner");
+  const calInput = document.getElementById("calories");
+
+  if (!food) {
+    alert("Please enter a food name first.");
+    return;
+  }
+
+  spinner.style.display = "inline-block";
+
+  try {
+    const response = await fetch("/get_calories", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ food_name: food })
+    });
+
+    const data = await response.json();
+
+    if (data.success) {
+      calInput.value = data.calories;
+    } else {
+      alert(data.error || "Couldn't estimate calories. Please enter manually.");
+    }
+  } catch (error) {
+    console.error("Error:", error);
+    alert("Error connecting to server.");
+  }
+
+  spinner.style.display = "none";
+}
+</script>
+{% endblock %}

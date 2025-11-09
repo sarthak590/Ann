@@ -1,0 +1,103 @@
+/* ===== Ann - Index (About) Page Styling ===== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background: linear-gradient(to bottom, #ff4545 0%, #ff8a8a 40%, #ffeaea 100%);
+  min-height: 100vh;
+  overflow-x: hidden; /* prevents scroll bar if image extends a bit */
+  position: relative;
+  overflow-y: hidden;   
+
+}
+/* ===== Rotating Bowl Image (Bottom Anchored) ===== */
+.rotating-bowl {
+  position: fixed;
+  bottom: -10vh;             /* slightly below viewport so only half is visible */
+  right: -10vw;              /* moves it to bottom-right */
+  transform: rotate(0deg);
+  width: 110%;               /* adjust size as needed */
+  height: auto;
+  opacity: 0.7;
+  z-index: 0;
+  pointer-events: none;
+  animation: spinBowl 30s linear infinite;
+}
+/* ===== Spin Animation ===== */
+@keyframes spinBowl {
+  from {
+    transform: translateX(-50%) rotate(0deg);
+  }
+  to {
+    transform: translateX(-50%) rotate(360deg);
+  }
+}
+
+/* make sure main content appears above image */
+.container {
+  max-width: 850px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Make sure the navbar blends perfectly */
+.navbar {
+  background: transparent !important;
+  position: relative;
+  z-index: 10;
+}
+
+/* Title */
+h2 {
+  color: #000000; /* light red to match Ann's theme */
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* Paragraphs */
+p {
+  line-height: 1.8;
+  font-size: 1.1rem;
+  color: #000000;
+}
+
+/* Lead paragraph */
+.lead {
+  color: #000000;
+  font-weight: 500;
+}
+
+
+/* Smooth fade-in animation for text */
+.text-center {
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+/* Animation keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.brand-ann {
+  font-family: 'Comic Sans MS', sans-serif;   /* or any font you like */
+  font-style: italic;                   /* example: italic style */
+  font-weight: 800;                     /* makes it bold */
+  color: #ffffff;                       /* stylish orange tone */
+  letter-spacing: 1px;                  /* adds some spacing */
+  text-transform: uppercase;            /* ensures ANN is uppercase */
+  font-size: 30px;
+}
+
+.brand-ann:hover {
+                      /* makes it bold */
+  color: #000000;                       /* stylish orange tone */
+  
+}

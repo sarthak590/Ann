@@ -1,0 +1,268 @@
+{% extends "layout.html" %}
+
+{% block extra_css %}
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+  /* ===== Base Layout ===== */
+  body {
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #ecfdf5, #f0fdf4);
+    font-family: 'Inter', sans-serif;
+  }
+
+  .content-area {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px 15px;
+    position: relative;
+    animation: fadeIn 1.2s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ===== Floating Lights (Ambient Glow) ===== */
+  .orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.3;
+    animation: float 12s ease-in-out infinite alternate;
+  }
+
+  .orb.one { top: -100px; right: -100px; width: 250px; height: 250px; background: #bbf7d0; }
+  .orb.two { bottom: -120px; left: -120px; width: 300px; height: 300px; background: #86efac; animation-delay: 3s; }
+
+  @keyframes float {
+    0% { transform: translateY(0) scale(1); }
+    100% { transform: translateY(-20px) scale(1.1); }
+  }
+
+  /* ===== Card Styling ===== */
+  .generator-card {
+    width: 100%;
+    margin-top:-90px;
+    max-width: 950px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+    padding: 40px;
+    position: relative;
+    z-index: 2;
+    animation: slideUp 0.8s ease forwards;
+    border: 1px solid #dcfce7;
+  }
+
+  @keyframes slideUp {
+    from { transform: translateY(30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+  .generator-card:hover {
+    box-shadow: 0 12px 30px rgba(22, 101, 52, 0.12);
+    transform: translateY(-3px);
+    transition: all 0.3s ease;
+  }
+
+  /* ===== Buttons ===== */
+  .btn-generate {
+    background: linear-gradient(90deg, #16a34a, #4ade80);
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 28px;
+    transition: all 0.3s ease;
+  }
+
+  .btn-generate:hover {
+    background: linear-gradient(90deg, #15803d, #22c55e);
+    transform: scale(1.03);
+    box-shadow: 0 5px 15px rgba(22, 101, 52, 0.2);
+  }
+
+  .btn-outline-success {
+    border-color: #22c55e;
+    color: #166534;
+    transition: all 0.3s ease;
+  }
+
+  .btn-outline-success:hover {
+    background: #dcfce7;
+    color: #14532d;
+    transform: scale(1.04);
+  }
+
+  /* ===== Result Section ===== */
+  .recipe-result {
+    margin-top: 35px;
+    background: #f9fefb;
+    border-radius: 16px;
+    border: 1px solid #bbf7d0;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(22, 101, 52, 0.05);
+    animation: fadeInUp 1s ease forwards;
+  }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .recipe-result h4 {
+    color: #166534;
+    font-weight: 700;
+  }
+
+  .recipe-result strong {
+    color: #15803d;
+  }
+
+  /* ===== Loader ===== */
+  #loader {
+    display: none;
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .spinner-border {
+    color: #16a34a;
+    width: 2rem;
+    height: 2rem;
+  }
+
+  /* ===== Animations ===== */
+  input, select {
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+  }
+
+  input:focus, select:focus {
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
+    transform: scale(1.02);
+  }
+
+  label {
+    font-weight: 500;
+    color: #14532d;
+  }
+</style>
+{% endblock %}
+
+{% block body %}
+<div class="content-area">
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+
+  <div class="card generator-card">
+    <h3 class="fw-bold text-success mb-3 d-flex align-items-center gap-2">
+      <i class="bi bi-magic"></i> AI Recipe Generator
+    </h3>
+    <p class="text-muted mb-4">Enter your ingredients or dish name — ANN will create a healthy, delicious recipe for you!</p>
+
+    <!-- 🧾 Form -->
+    <form method="POST" id="recipeForm" onsubmit="return validateForm()">
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label">Ingredients</label>
+          <input type="text" name="ingredients" id="ingredients" class="form-control" placeholder="e.g. tomato, onion, garlic">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Dish Name</label>
+          <input type="text" name="food_name" id="food_name" class="form-control" placeholder="e.g. Paneer Curry">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Servings</label>
+          <input type="number" min="1" step="any" name="quantity" class="form-control" placeholder="e.g. 2 servings">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Preference</label>
+          <select name="preference" class="form-select" required>
+            <option value="veg">Vegetarian</option>
+            <option value="non-veg">Non-Vegetarian</option>
+          </select>
+        </div>
+        <div class="col-md-12">
+          <label class="form-label">Allergies</label>
+          <input type="text" class="form-control" value="{{ allergies or 'None' }}" readonly>
+        </div>
+      </div>
+
+      <div class="mt-4 d-flex justify-content-start align-items-center gap-3">
+        <button type="submit" class="btn btn-generate">✨ Generate Recipe</button>
+        <div id="loader">
+          <div class="spinner-border" role="status"></div>
+          <p class="mt-2 text-success fw-semibold">Generating your recipe...</p>
+        </div>
+      </div>
+    </form>
+
+    {% if recipe_data %}
+    <div class="recipe-result mt-5">
+      <h4 class="fw-bold">{{ recipe_data.title }}</h4>
+      <p class="fst-italic">{{ recipe_data.description }}</p>
+
+      <p>
+        <strong>Prep:</strong> {{ recipe_data.prep_time }} |
+        <strong>Cook:</strong> {{ recipe_data.cook_time }} |
+        <strong>Total:</strong> {{ recipe_data.total_time }}
+      </p>
+      <p><strong>Calories:</strong> {{ recipe_data.calories }}</p>
+
+      <h5 class="mt-3">Ingredients</h5>
+      <ul>
+        {% for ing in recipe_data.ingredients %}
+        <li>{{ ing }}</li>
+        {% endfor %}
+      </ul>
+
+      <h5>Steps</h5>
+      <ol>
+        {% for step in recipe_data.steps %}
+        <li>{{ step }}</li>
+        {% endfor %}
+      </ol>
+
+      <p><strong>Nutrition:</strong> {{ recipe_data.nutrition_summary }}</p>
+
+      <!-- 💾 Actions -->
+      <div class="d-flex flex-wrap gap-2 mt-3">
+        <form method="POST" action="/save_recipe">
+          <input type="hidden" name="title" value="{{ recipe_data.title }}">
+          <input type="hidden" name="content" value="{{ recipe_data.description }}\n\nIngredients:\n{{ recipe_data.ingredients|join(', ') }}\n\nSteps:\n{{ recipe_data.steps|join('\n') }}">
+          <input type="hidden" name="calories" value="{{ recipe_data.calories }}">
+          <button type="submit" class="btn btn-outline-success">💾 Save Recipe</button>
+        </form>
+
+        <form method="POST" action="/email_recipe">
+          <input type="hidden" name="recipe_text" value="{{ recipe_data.title }}\n\n{{ recipe_data.description }}\n\nIngredients:\n{{ recipe_data.ingredients|join('\n') }}\n\nSteps:\n{{ recipe_data.steps|join('\n') }}">
+          <button type="submit" class="btn btn-outline-success">📧 Email Recipe</button>
+        </form>
+
+        <form method="POST" action="/blogs">
+          <input type="hidden" name="title" value="{{ recipe_data.title }}">
+          <input type="hidden" name="content" value="{{ recipe_data.description }}\n\nIngredients:\n{{ recipe_data.ingredients|join('\n') }}\n\nSteps:\n{{ recipe_data.steps|join('\n') }}\n\nNutrition:\n{{ recipe_data.nutrition_summary }}">
+          <button type="submit" class="btn btn-outline-success">📜 Post as Blog</button>
+        </form>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</div>
+
+<script>
+  function validateForm() {
+    const ingredients = document.getElementById("ingredients").value.trim();
+    const foodName = document.getElementById("food_name").value.trim();
+    if (!ingredients && !foodName) {
+      alert("Please provide at least ingredients or a dish name.");
+      return false;
+    }
+    document.getElementById("loader").style.display = "block";
+    return true;
+  }
+</script>
+{% endblock %}

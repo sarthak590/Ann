@@ -1,0 +1,236 @@
+{% extends "layout.html" %}
+
+{% block extra_css %}
+<style>
+  body {
+    background: linear-gradient(to bottom right, #f0fdf4, #dcfce7);
+    font-family: "Inter", sans-serif;
+    color: #064e3b;
+  }
+
+  .container {
+    margin-top: 90px;
+  }
+
+  h2 {
+    color: #15803d;
+    font-weight: 700;
+  }
+
+  .list-group-item {
+    border: 1px solid #d1fae5;
+    transition: all 0.2s ease;
+  }
+
+  .list-group-item:hover {
+    background: #ecfdf5;
+    transform: translateY(-2px);
+  }
+
+  .modal-header {
+    background: linear-gradient(90deg, #16a34a, #22c55e);
+    color: white;
+  }
+
+  pre {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+  }
+
+  #saveRecipeBtn, #addBlogBtn {
+    min-width: 150px;
+  }
+
+  #regionDisplay {
+    font-weight: 600;
+    color: #15803d;
+    margin-bottom: 10px;
+  }
+</style>
+{% endblock %}
+
+{% block body %}
+<div class="container py-5" style="margin-top: -230px;">
+  <h2 class="mb-3">Recommended Foods</h2>
+  <p class="text-muted">Goal: <strong>{{ goal }}</strong></p>
+  <p id="regionDisplay" class="text-success">Detecting your region...</p>
+
+  <!-- 🔍 Search Bar -->
+  <div class="input-group mb-4 mt-3">
+    <input type="text" id="searchInput" class="form-control" placeholder="Search for any food, category, or region...">
+    <button class="btn btn-success" id="searchBtn">Search</button>
+  </div>
+
+  <div id="searchResults" class="mt-3"></div>
+  <div id="regionRecommendations" class="mt-4"></div>
+
+  <hr>
+  <h4>All Foods Matching Your Goal</h4>
+  <div class="row mt-3">
+    {% for category, items in categories.items() %}
+      <div class="col-md-6 mb-4">
+        <h5 class="text-success">{{ category }}</h5>
+        <ul class="list-group shadow-sm">
+          {% for item in items %}
+            <li class="list-group-item food-item" 
+                data-food="{{ item['Food Items'] }}" 
+                data-calories="{{ item['kcal (per 100g)'] }}" 
+                style="cursor: pointer;">
+              <strong>{{ item["Food Items"] }}</strong><br>
+              <small>{{ item["Veg/Non-Veg"] }} | {{ item["kcal (per 100g)"] }} kcal | {{ item["Protein (g)"] }}g | {{ item["Region"] }}</small>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+<!-- 🍳 Recipe Modal -->
+<div class="modal fade" id="recipeModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-success text-white">
+        <h5 class="modal-title">AI-Generated Recipe</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body" id="recipeContent">
+        <p class="text-muted">Select a food item to view its recipe.</p>
+      </div>
+      <div class="modal-footer d-flex justify-content-between">
+        <button id="addBlogBtn" class="btn btn-outline-primary d-none">✍️ Add to Blog</button>
+        <button id="saveRecipeBtn" class="btn btn-outline-success d-none">💾 Save Recipe</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const recipeModalElement = document.getElementById("recipeModal");
+  const recipeModal = new bootstrap.Modal(recipeModalElement);
+  const recipeContent = document.getElementById("recipeContent");
+  const saveBtn = document.getElementById("saveRecipeBtn");
+  const addBlogBtn = document.getElementById("addBlogBtn");
+  const regionDisplay = document.getElementById("regionDisplay");
+  let currentRecipe = { title: "", content: "", calories: "" };
+
+  // 🟢 Click Food Item → Generate Recipe
+  document.addEventListener("click", async (e) => {
+    const item = e.target.closest(".food-item");
+    if (!item) return;
+
+    const food = item.dataset.food;
+    const calories = item.dataset.calories || "";
+
+    recipeContent.innerHTML = `<p class="text-muted">Generating recipe for <strong>${food}</strong>...</p>`;
+    recipeModal.show();
+    saveBtn.classList.add("d-none");
+    addBlogBtn.classList.add("d-none");
+
+    try {
+      const res = await fetch("/generate_recipe", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ food_item: food })
+      });
+
+      const data = await res.json();
+
+      if (data.recipe) {
+        currentRecipe = { title: food, content: data.recipe, calories };
+        recipeContent.innerHTML = `<pre class="p-3 bg-light rounded border">${data.recipe}</pre>`;
+        saveBtn.classList.remove("d-none");
+        addBlogBtn.classList.remove("d-none");
+      } else {
+        recipeContent.innerHTML = `<p class="text-danger">${data.error || "Failed to generate recipe."}</p>`;
+      }
+    } catch (err) {
+      console.error("Recipe fetch error:", err);
+      recipeContent.innerHTML = `<p class="text-danger">Error contacting AI service.</p>`;
+    }
+  });
+
+  // 💾 Save Recipe
+  saveBtn.addEventListener("click", async () => {
+    if (!currentRecipe.title || !currentRecipe.content) return;
+    const formData = new FormData();
+    formData.append("title", currentRecipe.title);
+    formData.append("content", currentRecipe.content);
+    formData.append("calories", currentRecipe.calories);
+
+    const res = await fetch("/save_recipe", { method: "POST", body: formData });
+    if (res.redirected) window.location.href = res.url;
+  });
+
+  // ✍️ Add to Blog
+  addBlogBtn.addEventListener("click", async () => {
+    if (!currentRecipe.title || !currentRecipe.content) return;
+    const formData = new FormData();
+    formData.append("title", currentRecipe.title + " — Recipe");
+    formData.append("content", currentRecipe.content);
+
+    const res = await fetch("/blogs", { method: "POST", body: formData });
+    if (res.redirected) window.location.href = res.url;
+  });
+
+  // 🌍 Auto-detect region + show it
+  if ("geolocation" in navigator) {
+    navigator.geolocation.getCurrentPosition(
+      async pos => {
+        try {
+          regionDisplay.textContent = "Detecting region...";
+          const res = await fetch("/get_region_recommendations", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ lat: pos.coords.latitude, lon: pos.coords.longitude })
+          });
+
+          const data = await res.json();
+
+          // ✅ Display region
+          if (data.region) {
+            regionDisplay.textContent = `Region detected: ${data.region}`;
+          } else {
+            regionDisplay.textContent = "Region could not be detected.";
+          }
+
+          // ✅ Display foods for that region
+          const regionDiv = document.getElementById("regionRecommendations");
+          let html = "";
+
+          for (const [title, list] of Object.entries({
+            "Recommended": data.recommended,
+            "Cravings": data.cravings,
+            "All Foods": data.all_foods
+          })) {
+            if (list && list.length) {
+              html += `<h4 class="mt-4">${title}</h4>
+                       <ul class="list-group shadow-sm mt-2">
+                       ${list.map(r => `
+                         <li class="list-group-item food-item"
+                             data-food="${r["Food Items"]}"
+                             data-calories="${r["kcal (per 100g)"]}"
+                             style="cursor:pointer;">
+                             <strong>${r["Food Items"]}</strong> - ${r["kcal (per 100g)"]} kcal
+                         </li>`).join("")}
+                       </ul>`;
+            }
+          }
+          regionDiv.innerHTML = html;
+        } catch {
+          regionDisplay.textContent = "Unable to fetch region recommendations.";
+        }
+      },
+      () => regionDisplay.textContent = "Location access denied.",
+      { enableHighAccuracy: true, timeout: 10000 }
+    );
+  } else {
+    regionDisplay.textContent = "Geolocation not supported.";
+  }
+});
+</script>
+{% endblock %}

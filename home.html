@@ -1,0 +1,148 @@
+{% extends "layout.html" %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+{% endblock %}
+
+{% block body %}
+<div class="main-content py-4" style="
+  background: linear-gradient(135deg, #f0fdf4, #e9faef, #f4fdf6);
+  min-height: calc(100vh - 80px);
+">
+  <div class="container" style="max-width: 1200px;">
+
+    <!-- 🌿 Welcome Section -->
+    <div class="d-flex justify-content-between align-items-center flex-wrap mb-4">
+      <div>
+        <h2 class="fw-bold" style="color: #166534;">Welcome back, {{ name or 'User' }} 👋</h2>
+        <p class="text-muted mb-0">Your personalized health and nutrition summary.</p>
+      </div>
+      <a href="/user_info" class="btn btn-outline-success mt-3 mt-md-0" style="border-radius: 8px;">Profile</a>
+    </div>
+
+    <!-- 🔥 Calorie Progress Card -->
+    <div class="card border-0 shadow-sm mb-5" style="
+        border-radius: 14px;
+        background: #f6fef9;
+        border: 1px solid #d9f9df;
+        box-shadow: 0 4px 12px rgba(22, 101, 52, 0.05);
+    ">
+      <div class="card-body p-4">
+        <div class="d-flex justify-content-between align-items-center flex-wrap">
+          <h5 class="fw-bold d-flex align-items-center gap-2 mb-2" style="color: #166534;">
+            <i class="bi bi-fire"></i> Today's Calorie Progress
+          </h5>
+          <p class="mb-2 text-secondary">Goal: <strong>{{ goal_calories }} kcal</strong></p>
+        </div>
+
+        <div class="progress mt-2" style="height: 16px; background: #dcfce7; border-radius: 6px;">
+          <div class="progress-bar" role="progressbar"
+               style="
+                 width: {{ percent }}%;
+                 background: linear-gradient(90deg, #16a34a, #22c55e, #4ade80);
+                 border-radius: 6px;
+                 transition: width 0.6s ease;
+               ">
+          </div>
+        </div>
+
+        <div class="d-flex justify-content-between mt-2">
+          <small style="color: #166534;">Consumed: <strong>{{ consumed }} kcal</strong></small>
+          <small style="color: #166534;">Remaining: <strong>{{ remaining }} kcal</strong></small>
+        </div>
+
+        <p class="mt-3 mb-0 fw-semibold" style="color: #15803d;">
+          You’ve completed {{ percent }}% of your daily goal 🌿
+        </p>
+      </div>
+    </div>
+
+    <!-- 🍏 Feature Grid -->
+    <div class="row g-4">
+      {% set cards = [
+        {"icon":"apple","title":"Recommended Foods","text":"View meals aligned with your health goals.","link":"/recommended","bg":"#f1fdf4"},
+        {"icon":"sparkles","title":"AI Recipe Generator","text":"Create AI-powered recipes instantly.","link":"/create_your_own","bg":"#f0fdf4"},
+        {"icon":"activity","title":"Calorie Tracker","text":"Track what you eat and stay balanced.","link":"/track_calories","bg":"#eefbf2"},
+        {"icon":"file-text","title":"Food & Health Blogs","text":"Read and share stories on nutrition.","link":"/blogs","bg":"#f3fdf6"},
+        {"icon":"mail","title":"Email My Recipe","text":"Send your AI recipes directly to your inbox.","link":"/email_recipe","bg":"#f1fdf5"},
+        {"icon":"user","title":"Profile Settings","text":"Update details to fine-tune recommendations.","link":"/user_info","bg":"#f2fdf6"}
+      ] %}
+
+      {% for c in cards %}
+      <div class="col-lg-4 col-md-6">
+        <div class="feature-card card border-0 h-100 text-center p-4"
+             style="
+               border-radius: 12px;
+               background: {{ c.bg }};
+               border: 1px solid #d4f3de;
+               transition: all 0.3s ease;
+               box-shadow: 0 2px 10px rgba(22, 101, 52, 0.04);
+             ">
+          <div class="icon-circle mx-auto mb-3" style="
+               background: #bbf7d0;
+               width: 68px;
+               height: 68px;
+               border-radius: 50%;
+               display: flex;
+               align-items: center;
+               justify-content: center;
+             ">
+            <i data-lucide="{{ c.icon }}" style="width: 32px; height: 32px; color: #14532d;"></i>
+          </div>
+          <h5 class="fw-bold mb-2" style="color: #14532d;">{{ c.title }}</h5>
+          <p class="text-muted small mb-3">{{ c.text }}</p>
+          <a href="{{ c.link }}" class="btn btn-moderate px-4 py-2">{{ c.btn or 'Open' }}</a>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+
+  </div>
+</div>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>lucide.createIcons();</script>
+
+<style>
+  body {
+    background-color: #f6fdf8;
+    color: #1b4332;
+    font-family: "Inter", sans-serif;
+  }
+
+  .feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 20px rgba(22, 101, 52, 0.08);
+  }
+
+  .btn-moderate {
+    color: #ffffff;
+    background: linear-gradient(90deg, #15803d, #16a34a, #22c55e);
+    border: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+
+  .btn-moderate:hover {
+    background: linear-gradient(90deg, #166534, #15803d, #16a34a);
+    transform: scale(1.05);
+  }
+
+  .progress-bar {
+    box-shadow: none;
+  }
+
+  .text-success {
+    color: #166534 !important;
+  }
+
+  .text-muted {
+    color: #647069 !important;
+  }
+
+  @media (max-width: 768px) {
+    .feature-card {
+      padding: 20px;
+    }
+  }
+</style>
+{% endblock %}

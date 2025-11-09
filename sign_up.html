@@ -1,0 +1,204 @@
+{% extends "layout.html" %}
+
+{% block extra_css %}
+<style>
+  /* Reset layout interference */
+  html, body {
+    height: 100%;
+    width: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Hide layout elements like sidebar/topbar if any */
+  .sidebar, .topbar, main, header, nav {
+    display: none !important;
+  }
+
+  /* Make sure parent fills the viewport */
+  body {
+    background: linear-gradient(to bottom right, #f0fdf4, #ffffff, #f0fdf4);
+    font-family: "Inter", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* full viewport height */
+  }
+
+  /* Wrapper ensures centering works across browsers */
+  .signup-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+
+  .signup-container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 420px;
+  }
+
+  h2 {
+    text-align: center;
+    color: #166534;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+
+  label {
+    color: #166534;
+    font-weight: 500;
+  }
+
+  input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #bbf7d0;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 15px;
+  }
+
+  input:focus {
+    border-color: #22c55e;
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.15);
+    outline: none;
+  }
+
+  button {
+    background: linear-gradient(90deg, #16a34a, #22c55e);
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #15803d, #16a34a);
+  }
+
+  .message {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+    color: #b91c1c;
+  }
+
+  .footer-text {
+    text-align: center;
+    margin-top: 15px;
+  }
+
+  .footer-text a {
+    color: #16a34a;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .footer-text a:hover {
+    text-decoration: underline;
+  }
+</style>
+{% endblock %}
+
+{% block body %}
+<!-- ✅ Wrapper to ensure centering -->
+<div class="signup-page">
+  <div class="signup-container">
+    <h2>Create Account</h2>
+    <form id="signupForm">
+      <label for="email">Email Address</label>
+      <input type="email" id="email" placeholder="Enter your email" required />
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter password" required />
+
+      <label for="confirm-password">Confirm Password</label>
+      <input type="password" id="confirm-password" placeholder="Re-enter password" required />
+
+      <button type="submit" id="signupBtn">Sign Up</button>
+
+      <p class="message" id="message"></p>
+
+      <div class="footer-text">
+        Already have an account? <a href="/login">Log In</a>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+  const form = document.getElementById("signupForm");
+  const messageEl = document.getElementById("message");
+  const signupBtn = document.getElementById("signupBtn");
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    const email = document.getElementById("email").value.trim();
+    const password = document.getElementById("password").value.trim();
+    const confirmPassword = document.getElementById("confirm-password").value.trim();
+
+    // 🧩 Simple validation
+    if (!email || !password || !confirmPassword) {
+      messageEl.textContent = "⚠ Please fill in all fields.";
+      messageEl.style.color = "#b91c1c";
+      return;
+    }
+
+    if (password !== confirmPassword) {
+      messageEl.textContent = "❌ Passwords do not match.";
+      messageEl.style.color = "#b91c1c";
+      return;
+    }
+
+    signupBtn.disabled = true;
+    signupBtn.textContent = "Creating...";
+    messageEl.textContent = "";
+
+    try {
+      const formData = new URLSearchParams();
+      formData.append("email", email);
+      formData.append("password", password);
+      formData.append("confirm_password", confirmPassword);
+
+      const response = await fetch("/sign_up", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: formData.toString(),
+      });
+
+      const data = await response.text();
+
+      if (response.ok) {
+        messageEl.textContent = "✅ Account created successfully!";
+        messageEl.style.color = "#15803d";
+        form.reset();
+
+        setTimeout(() => {
+          window.location.href = "/user_info";
+        }, 1000);
+      } else {
+        messageEl.textContent = "❌ Signup failed. Try again.";
+        messageEl.style.color = "#b91c1c";
+      }
+    } catch (err) {
+      console.error(err);
+      messageEl.textContent = "⚠ Could not connect to the server. Please try again.";
+      messageEl.style.color = "#b91c1c";
+    }
+
+    signupBtn.disabled = false;
+    signupBtn.textContent = "Sign Up";
+  });
+</script>
+{% endblock %}

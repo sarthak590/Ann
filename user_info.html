@@ -1,0 +1,274 @@
+{% extends "layout.html" %}
+
+{% block extra_css %}
+<style>
+  :root {
+    --green-50: #f0fdf4;
+    --green-100: #dcfce7;
+    --green-200: #bbf7d0;
+    --green-500: #22c55e;
+    --green-600: #16a34a;
+    --emerald-600: #059669;
+    --green-800: #166534;
+  }
+
+  body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background: linear-gradient(to bottom right, var(--green-50), #ecfdf5, #f0fdf4);
+    color: var(--green-800);
+    padding-top: 80px;
+    padding-left: 100px;
+    overflow-y: auto;
+  }
+
+  .blob {
+    position: fixed;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, var(--green-500), var(--emerald-600));
+    filter: blur(120px);
+    opacity: 0.25;
+    animation: floatBlob 18s ease-in-out infinite alternate;
+    z-index: 0;
+  }
+  .blob:nth-child(1) { top: -100px; left: -100px; animation-delay: 0s; }
+  .blob:nth-child(2) { bottom: -120px; right: -120px; animation-delay: 6s; }
+
+  @keyframes floatBlob {
+    0% { transform: translateY(0) translateX(0); }
+    100% { transform: translateY(40px) translateX(40px); }
+  }
+
+  .profile-card {
+    position: relative;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(18px);
+    border-radius: 24px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+    padding: 48px;
+    max-width: 100%;
+    margin-right: 130px;
+    margin-top: -120px;
+    z-index: 2;
+    animation: fadeUp 0.8s ease-out;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  h3 {
+    text-align: center;
+    color: var(--emerald-600);
+    font-weight: 800;
+    font-size: 2rem;
+    margin-bottom: 1.8rem;
+  }
+
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+  }
+
+  .info-item {
+    background: linear-gradient(180deg, #ffffffcc, #f8fffacc);
+    border: 1px solid var(--green-100);
+    border-radius: 16px;
+    padding: 16px 18px;
+    transition: all 0.3s ease;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(22, 101, 52, 0.05);
+  }
+
+  .info-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(22, 101, 52, 0.12);
+  }
+
+  .info-item strong {
+    display: block;
+    color: var(--emerald-600);
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 4px;
+  }
+
+  .info-item span, .info-item input, .info-item select {
+    color: #0b3d2e;
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+
+  input.form-control, select.form-select {
+    border: 1px solid var(--green-200);
+    border-radius: 10px;
+    text-align: center;
+  }
+
+  .btn-emerald {
+    background: linear-gradient(90deg, var(--green-500), var(--emerald-600));
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 18px;
+    transition: all 0.3s ease;
+  }
+
+  .btn-emerald:hover {
+    background: linear-gradient(90deg, var(--green-600), var(--emerald-600));
+    transform: scale(1.05);
+    box-shadow: 0 0 16px rgba(34, 197, 94, 0.6);
+  }
+
+  .section-title {
+    text-align: center;
+    color: var(--emerald-600);
+    font-weight: 700;
+    font-size: 1.3rem;
+    margin: 40px 0 20px;
+  }
+
+  .user-blogs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+  }
+
+  .blog-card {
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid #dcfce7;
+    border-radius: 16px;
+    padding: 20px 24px;
+    box-shadow: 0 4px 20px rgba(22, 101, 52, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(22, 101, 52, 0.15);
+  }
+
+  .blog-card h5 {
+    color: #059669;
+    font-weight: 700;
+    font-size: 1.05rem;
+  }
+
+  .blog-card p {
+    color: #166534;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .blog-card small {
+    font-size: 13px;
+    color: #64748b;
+  }
+</style>
+{% endblock %}
+
+{% block body %}
+<div class="blob"></div>
+<div class="blob"></div>
+
+<div class="profile-card shadow-lg">
+  <h3>🌱 Your Profile</h3>
+
+  <!-- 🌿 VIEW MODE -->
+  <div id="viewMode">
+    <div class="info-grid mb-4">
+      <div class="info-item"><strong>Name</strong><span>{{ user.name }}</span></div>
+      <div class="info-item"><strong>Age</strong><span>{{ user.age }}</span></div>
+      <div class="info-item"><strong>Height</strong><span>{{ user.height }} cm</span></div>
+      <div class="info-item"><strong>Weight</strong><span>{{ user.weight }} kg</span></div>
+      <div class="info-item"><strong>Gender</strong><span>{{ user.gender }}</span></div>
+      <div class="info-item"><strong>Goal</strong><span>{{ user.goal }}</span></div>
+      <div class="info-item"><strong>Allergies</strong><span>{{ user.allergies or "None" }}</span></div>
+    </div>
+
+    <div class="d-grid mt-3">
+      <button class="btn-emerald w-100" id="editBtn">Edit Profile</button>
+    </div>
+  </div>
+
+  <!-- 🌿 EDIT MODE -->
+  <div id="editMode" style="display: none;">
+    <form action="/user_info" method="POST">
+      <div class="info-grid mb-4">
+        <div class="info-item"><strong>Name</strong><input type="text" name="name" value="{{ user.name }}" class="form-control text-center"></div>
+        <div class="info-item"><strong>Age</strong><input type="number" name="age" value="{{ user.age }}" class="form-control text-center"></div>
+        <div class="info-item"><strong>Height (cm)</strong><input type="number" name="height" value="{{ user.height }}" class="form-control text-center"></div>
+        <div class="info-item"><strong>Weight (kg)</strong><input type="number" name="weight" value="{{ user.weight }}" class="form-control text-center"></div>
+        <div class="info-item"><strong>Gender</strong>
+          <select name="gender" class="form-select text-center">
+            <option value="Male" {% if user.gender == 'Male' %}selected{% endif %}>Male</option>
+            <option value="Female" {% if user.gender == 'Female' %}selected{% endif %}>Female</option>
+            <option value="Other" {% if user.gender == 'Other' %}selected{% endif %}>Other</option>
+          </select>
+        </div>
+        <div class="info-item"><strong>Goal</strong>
+          <select name="goal" class="form-select text-center">
+            <option value="Lose Weight" {% if user.goal == 'Lose Weight' %}selected{% endif %}>Lose Weight</option>
+            <option value="Gain Muscle" {% if user.goal == 'Gain Muscle' %}selected{% endif %}>Gain Muscle</option>
+            <option value="Maintain" {% if user.goal == 'Maintain' %}selected{% endif %}>Maintain</option>
+          </select>
+        </div>
+        <div class="info-item"><strong>Allergies</strong><input type="text" name="allergies" value="{{ user.allergies }}" class="form-control text-center"></div>
+      </div>
+
+      <div class="d-flex justify-content-between mt-3">
+        <button type="button" id="cancelBtn" class="btn btn-outline-secondary w-50 me-2">Cancel</button>
+        <button type="submit" class="btn-emerald w-50">Save Changes</button>
+      </div>
+    </form>
+  </div>
+
+  {% if blogs %}
+    <div class="section-title">📝 Your Blogs</div>
+    <div class="user-blogs">
+      {% for blog in blogs %}
+        <div class="blog-card">
+          <h5>{{ blog.title }}</h5>
+          <p>{{ blog.content[:200] }}{% if blog.content|length > 200 %}...{% endif %}</p>
+          <small>📅 Posted on {{ blog.created_at }}</small>
+          <div class="text-end mt-2">
+            <a href="/blogs" class="btn btn-sm btn-emerald">View All</a>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <hr>
+    <p class="text-center text-muted">You haven’t written any blogs yet.</p>
+    <div class="text-center mt-3">
+      <a href="/blogs" class="btn-emerald">✍️ Write Your First Blog</a>
+    </div>
+  {% endif %}
+</div>
+
+<script>
+  const editBtn = document.getElementById("editBtn");
+  const cancelBtn = document.getElementById("cancelBtn");
+  const viewMode = document.getElementById("viewMode");
+  const editMode = document.getElementById("editMode");
+
+  if (editBtn) {
+    editBtn.addEventListener("click", () => {
+      viewMode.style.display = "none";
+      editMode.style.display = "block";
+    });
+  }
+
+  if (cancelBtn) {
+    cancelBtn.addEventListener("click", () => {
+      editMode.style.display = "none";
+      viewMode.style.display = "block";
+    });
+  }
+</script>
+{% endblock %}

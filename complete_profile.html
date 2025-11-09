@@ -1,0 +1,57 @@
+{% extends "layout.html" %}
+{% block main %}
+
+<div class="d-flex justify-content-center align-items-center vh-100" style="background-color: #e6f7f1;">
+  <div class="card shadow-lg p-4" style="width: 380px; border-radius: 12px;">
+    <h4 class="text-center mb-4 fw-bold" style="color: #00a37a;">Complete Your Profile</h4>
+    <form method="POST" action="/complete_profile">
+      <div class="mb-3">
+        <label class="form-label">Name</label>
+        <input type="text" class="form-control" name="name" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Age</label>
+        <input type="number" class="form-control" name="age" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Height (cm)</label>
+        <input type="number" class="form-control" name="height" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Weight (kg)</label>
+        <input type="number" class="form-control" name="weight" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Gender</label>
+        <select class="form-select" name="gender" required>
+          <option value="" selected disabled>Select</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Goal</label>
+        <input type="text" class="form-control" name="goal" placeholder="e.g. Weight Loss, Muscle Gain" required>
+      </div>
+
+      <div class="mb-4">
+        <label class="form-label">Allergies</label>
+        <input type="text" class="form-control" name="allergies" placeholder="List any allergies">
+      </div>
+
+      <div class="d-grid">
+        <button type="submit" class="btn btn-success" style="background-color: #00a37a; border: none;">
+          Save Profile
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
+
+{% endblock %}

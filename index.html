@@ -1,0 +1,537 @@
+{% extends "layout.html" %}
+
+{% block extra_css %}
+<style>
+  /* ------------------------------------------------------
+     Theme & Reset
+     ------------------------------------------------------ */
+  :root{
+    --bg-1: #0f1724; /* slate-900 */
+    --bg-2: #0b1220; /* gray-900 */
+    --bg-3: #111827; /* slate-800 */
+    --emerald-500: #10b981;
+    --green-600: #16a34a;
+    --emerald-400: rgba(16,185,129,0.9);
+    --muted: #cbd5e1; /* gray-300-ish for body */
+    --glass: rgba(255,255,255,0.04);
+    --glass-2: rgba(255,255,255,0.02);
+    --card-bg: rgba(255,255,255,0.03);
+  }
+
+  /* strong override so layout.html sidebar/topbar don't shift this page */
+  .sidebar, .topbar, main, header, nav {
+    display: none !important;
+  }
+  html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, var(--bg-1), var(--bg-2), var(--bg-3));
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    color: #fff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow: hidden;
+  }
+
+  /* ------------------------------------------------------
+     Full-screen layout grid
+     ------------------------------------------------------ */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 48px;
+    padding: 64px;
+    box-sizing: border-box;
+  }
+
+  @media (max-width: 900px) {
+    .hero {
+      grid-template-columns: 1fr;
+      padding: 28px;
+      gap: 28px;
+      align-items: start;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      min-height: 100vh;
+    }
+  }
+
+  /* background blobs (floating) */
+  .bg-blob {
+    position: absolute;
+    width: 560px;
+    height: 560px;
+    border-radius: 50%;
+    filter: blur(90px);
+    opacity: 0.12;
+    z-index: 0;
+    pointer-events: none;
+    animation: blobFloat 14s ease-in-out infinite;
+  }
+  .bg-blob.left {
+    top: -140px;
+    left: -160px;
+    background: radial-gradient(circle at 30% 30%, rgba(16,185,129,0.16), rgba(22,163,74,0.06));
+    animation-duration: 18s;
+  }
+  .bg-blob.right {
+    bottom: -140px;
+    right: -160px;
+    background: radial-gradient(circle at 70% 70%, rgba(22,163,74,0.14), rgba(16,185,129,0.04));
+    animation-duration: 20s;
+    animation-delay: 2s;
+  }
+  @keyframes blobFloat {
+    0% { transform: translate3d(0,0,0) rotate(0deg); }
+    25% { transform: translate3d(18px,-12px,0) rotate(2deg); }
+    50% { transform: translate3d(0px,8px,0) rotate(-1deg); }
+    75% { transform: translate3d(-18px,-8px,0) rotate(1deg); }
+    100% { transform: translate3d(0,0,0) rotate(0deg); }
+  }
+
+  /* ------------------------------------------------------
+     LEFT: Content Column
+     ------------------------------------------------------ */
+  .hero-left {
+    position: relative;
+    z-index: 5;
+    padding-right: 20px;
+  }
+
+  .brand {
+    display: inline-block;
+    color: white;
+    font-weight: 900;
+    font-size: 96px; /* 80px+ as requested */
+    line-height: 0.9;
+    letter-spacing: -2px;
+    transform-origin: center;
+    opacity: 0;
+    animation: logoDrop 900ms cubic-bezier(.2,.9,.3,1) 200ms both;
+    text-shadow: 0 6px 30px rgba(16,185,129,0.08), 0 2px 6px rgba(0,0,0,0.6);
+    font-family: "Segoe UI", Roboto, -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  @keyframes logoDrop {
+    0% { transform: translateY(-60px) scale(.85); opacity: 0; }
+    60% { transform: translateY(18px) scale(1.06); opacity: 1; }
+    100% { transform: translateY(0) scale(1); opacity: 1; }
+  }
+
+  /* subtitle / description paragraphs */
+  .hero-desc {
+    margin-top: 18px;
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1.75;
+    max-width: 60ch;
+    opacity: 0;
+    transform: translateX(-40px);
+    animation: slideLeft 800ms ease forwards;
+    animation-delay: 400ms;
+  }
+
+  /* staggered paragraphs */
+  .hero-desc p {
+    margin: 0 0 14px 0;
+    color: rgba(203,213,225,0.95); /* gray-300 style */
+  }
+  .hero-desc p .hl {
+    color: var(--emerald-400);
+    text-shadow: 0 0 14px rgba(16,185,129,0.16);
+    animation: textGlow 2.4s ease-in-out infinite;
+  }
+
+  @keyframes slideLeft {
+    0% { opacity: 0; transform: translateX(-40px); }
+    100% { opacity: 1; transform: translateX(0); }
+  }
+
+  /* stagger animation for each paragraph using nth-child */
+  .hero-desc p:nth-child(1) { animation: slideLeft 700ms ease both; animation-delay: 420ms; }
+  .hero-desc p:nth-child(2) { animation: slideLeft 700ms ease both; animation-delay: 620ms; }
+  .hero-desc p:nth-child(3) { animation: slideLeft 700ms ease both; animation-delay: 820ms; }
+
+  @keyframes textGlow {
+    0% { text-shadow: 0 0 0 rgba(16,185,129,0.0); }
+    50% { text-shadow: 0 0 14px rgba(16,185,129,0.18); }
+    100% { text-shadow: 0 0 0 rgba(16,185,129,0.0); }
+  }
+
+  /* CTA line */
+  .cta-line {
+    margin-top: 22px;
+    font-weight: 700;
+    color: var(--emerald-400);
+    letter-spacing: 0.2px;
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, rgba(16,185,129,0.05), rgba(22,163,74,0.03));
+    box-shadow: 0 6px 24px rgba(16,185,129,0.06);
+    animation: ctaPulse 2s ease-in-out infinite;
+    opacity: 0;
+    transform: translateY(8px);
+    animation-delay: 1050ms;
+    animation-fill-mode: both;
+  }
+  @keyframes ctaPulse {
+    0% { transform: translateY(6px) scale(1); box-shadow: 0 6px 22px rgba(16,185,129,0.03); }
+    50% { transform: translateY(0px) scale(1.02); box-shadow: 0 10px 36px rgba(16,185,129,0.12); }
+    100% { transform: translateY(6px) scale(1); box-shadow: 0 6px 22px rgba(16,185,129,0.03); }
+  }
+
+  /* Buttons group */
+  .action-row {
+    margin-top: 26px;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    opacity: 0;
+    transform: translateY(18px);
+    animation: fadeInUp 700ms ease both;
+    animation-delay: 1.2s;
+  }
+
+  @keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(20px) scale(.98); }
+    100% { opacity: 1; transform: translateY(0) scale(1); }
+  }
+
+  .btn-solid {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(90deg, var(--emerald-500), var(--green-600));
+    color: white;
+    padding: 14px 22px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(16,185,129,0.12);
+    transition: transform 220ms ease, box-shadow 220ms ease;
+  }
+  .btn-solid:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 46px rgba(16,185,129,0.22);
+  }
+
+  .btn-outlined {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    color: rgba(203,213,225,0.98);
+    padding: 12px 20px;
+    border-radius: 999px;
+    border: 1px solid rgba(203,213,225,0.08);
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 220ms ease, box-shadow 220ms ease, background 220ms ease;
+  }
+  .btn-outlined:hover {
+    transform: translateY(-3px);
+    background: rgba(255,255,255,0.02);
+    box-shadow: 0 10px 30px rgba(16,185,129,0.06);
+  }
+
+  /* small accent tip */
+  .small-tip {
+    margin-top: 14px;
+    font-size: 13px;
+    color: rgba(203,213,225,0.7);
+  }
+
+  /* ------------------------------------------------------
+     RIGHT: Illustration Column
+     ------------------------------------------------------ */
+  .hero-right {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 520px;
+  }
+
+  /* concentric circles container */
+  .circles {
+    position: relative;
+    width: 360px;
+    height: 360px;
+    display: grid;
+    place-items: center;
+    transform-origin: center;
+    opacity: 0;
+    animation: popRight 950ms cubic-bezier(.18,.9,.25,1) 350ms both;
+  }
+
+  @media (max-width: 900px) {
+    .circles { width: 260px; height: 260px; margin: 0 auto; animation-delay: 1400ms; }
+  }
+
+  @keyframes popRight {
+    0% { transform: translateX(100px) scale(.5); opacity: 0; }
+    35% { transform: translateX(-16px) scale(1.04); opacity: 1; }
+    70% { transform: translateX(6px) scale(.98); }
+    100% { transform: translateX(0) scale(1); opacity: 1; }
+  }
+
+  /* outer circle */
+  .circle-outer {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 6px solid rgba(16,185,129,0.30); /* emerald-500/30 */
+    display: grid;
+    place-items: center;
+    animation: pulse 2.6s ease-in-out infinite;
+  }
+  /* middle */
+  .circle-mid {
+    position: absolute;
+    width: 76%;
+    height: 76%;
+    border-radius: 50%;
+    border: 8px solid rgba(16,185,129,0.22); /* emerald-400/40 */
+    display: grid;
+    place-items: center;
+    animation: pulse 2.6s ease-in-out infinite;
+    animation-delay: 0.18s;
+  }
+  /* inner */
+  .circle-inner {
+    position: absolute;
+    width: 52%;
+    height: 52%;
+    border-radius: 50%;
+    border: 10px solid rgba(16,185,129,0.14); /* emerald-300/50 */
+    display: grid;
+    place-items: center;
+    animation: pulse 2.6s ease-in-out infinite;
+    animation-delay: 0.36s;
+  }
+
+  @keyframes pulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.05); opacity: 0.9; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+
+  /* glow behind circles */
+  .circles::before {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, rgba(16,185,129,0.12), rgba(22,163,74,0.02));
+    filter: blur(36px);
+    z-index: -2;
+    opacity: 1;
+  }
+  @media (max-width:900px){ .circles::before { width: 320px; height: 320px; } }
+
+  /* center solid circle with chef hat */
+  .circle-core {
+    width: 46%;
+    height: 46%;
+    border-radius: 50%;
+    background: linear-gradient(180deg, var(--emerald-500), var(--green-600));
+    display: grid;
+    place-items: center;
+    box-shadow: 0 8px 40px rgba(16,185,129,0.18), inset 0 -8px 24px rgba(0,0,0,0.12);
+    transform-origin: center;
+    animation: corePulse 2s ease-in-out infinite;
+  }
+
+  @keyframes corePulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+  }
+
+  .chef {
+    font-size: 36px;
+    transform-origin: center;
+    animation: chefFloat 3.2s ease-in-out infinite;
+    display: inline-block;
+    filter: drop-shadow(0 6px 20px rgba(0,0,0,0.28));
+  }
+
+  @keyframes chefFloat {
+    0% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-12px) rotate(-2deg); }
+    100% { transform: translateY(0) rotate(0deg); }
+  }
+
+  /* decorative icons around circles */
+  .sparkle, .heart, .leaf, .waves {
+    position: absolute;
+    font-size: 18px;
+    opacity: 0.95;
+    transform-origin: center;
+  }
+  .sparkle { top: 14%; left: 12%; animation: sparkleAnim 5s linear infinite; }
+  .sparkle.two { top: 84%; left: 78%; animation-delay: 0.6s; font-size: 22px; }
+  @keyframes sparkleAnim {
+    0% { transform: rotate(0) scale(0.9); opacity: 0.95; }
+    50% { transform: rotate(45deg) scale(1.2); opacity: 1; }
+    100% { transform: rotate(360deg) scale(0.9); opacity: 0.95; }
+  }
+  .heart { top: 8%; right: 18%; font-size: 20px; animation: heartFloat 3.6s ease-in-out infinite; opacity: 0.95; }
+  @keyframes heartFloat {
+    0% { transform: translateY(0) scale(1); opacity: 0.95; }
+    50% { transform: translateY(-10px) scale(1.08); opacity: 1; }
+    100% { transform: translateY(0) scale(1); opacity: 0.95; }
+  }
+  .leaf { bottom: 10%; left: 16%; font-size: 18px; animation: leafSpin 6s linear infinite; opacity: 0.95; }
+  @keyframes leafSpin {
+    0% { transform: rotate(0deg) scale(1); }
+    50% { transform: rotate(12deg) scale(1.02); }
+    100% { transform: rotate(0deg) scale(1); }
+  }
+
+  /* wifi-style waves (three arcs) */
+  .waves {
+    left: 6%;
+    bottom: 6%;
+    width: 40px;
+    height: 40px;
+  }
+  .waves span {
+    display: block;
+    position: absolute;
+    border-bottom: 2px solid rgba(255,255,255,0.12);
+    border-radius: 60px;
+    transform-origin: center left;
+    left: 0;
+    bottom: 6px;
+    opacity: 0;
+    animation: wave 1800ms ease-out infinite;
+  }
+  .waves span:nth-child(1) { width: 28px; bottom: 4px; animation-delay: 0s; }
+  .waves span:nth-child(2) { width: 36px; bottom: 12px; animation-delay: 200ms; }
+  .waves span:nth-child(3) { width: 44px; bottom: 20px; animation-delay: 400ms; }
+
+  @keyframes wave {
+    0% { transform: scaleX(0.2); opacity: 0.6; }
+    50% { transform: scaleX(1.0); opacity: 0.14; }
+    100% { transform: scaleX(1.6); opacity: 0; }
+  }
+
+  /* ------------------------------------------------------
+     Footer icon buttons cluster
+     ------------------------------------------------------ */
+  .footer-cluster {
+    position: absolute;
+    right: 40px;
+    bottom: 36px;
+    display: flex;
+    gap: 12px;
+    z-index: 6;
+  }
+
+  .icon-btn {
+    width: 56px;
+    height: 56px;
+    border-radius: 999px;
+    display: inline-grid;
+    place-items: center;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.05);
+    color: #fff;
+    cursor: pointer;
+    transition: transform 240ms cubic-bezier(.2,.9,.2,1), box-shadow 240ms;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.45);
+    font-size: 18px;
+  }
+
+  .icon-btn:hover {
+    transform: translateY(-6px) scale(1.06);
+    box-shadow: 0 20px 48px rgba(16,185,129,0.16);
+  }
+
+  /* small helper to lay out left column content nicely on mobile */
+  @media (max-width:900px){
+    .hero-left { order: 1; padding: 6px 4px; }
+    .hero-right { order: 2; padding: 10px 0 60px 0; }
+    .footer-cluster { right: 16px; bottom: 18px; }
+  }
+
+  /* small text */
+  .muted { color: rgba(203,213,225,0.7); }
+
+</style>
+{% endblock %}
+
+{% block body %}
+  <!-- floating background blobs -->
+  <div class="bg-blob left"></div>
+  <div class="bg-blob right"></div>
+
+  <section class="hero" role="main" aria-label="ANN landing hero">
+    <!-- LEFT: content -->
+    <div class="hero-left">
+      <!-- Brand / Logo -->
+      <div class="brand" aria-hidden="true">अन्न.</div>
+
+      <!-- description paragraphs with highlighted phrases -->
+      <div class="hero-desc" aria-live="polite">
+        <p>
+          Nutrition is much more than <span class="hl">just eating</span> — for us at ANN we think it's much bigger than life itself.
+          We combine evidence-based guidance with local Indian cuisine wisdom to help you eat better, live better.
+        </p>
+        <p>
+          ANN is built for a <span class="hl">community</span> of people who want practical, delicious, and sustainable nutrition advice.
+          We aim to inspire behavior change without taking away the joy of food.
+        </p>
+        <p>
+          Join us to <span class="hl">inspire, aspire the peoples</span> around you through good food, mindful choices, and shared recipes.
+          Start a journey that celebrates culture, health, and taste.
+        </p>
+      </div>
+
+      <!-- CTA & Buttons -->
+      <div class="cta-line">Sign up now and start your journey with ANN |</div>
+
+      <div class="action-row" role="group" aria-label="Primary actions">
+        <a class="btn-solid" href="/sign_up" title="Sign Up">Sign Up</a>
+        <a class="btn-outlined" href="/login" title="Log in">Login</a>
+      </div>
+
+      <div class="small-tip muted">No credit card required • Join the community</div>
+    </div>
+
+    <!-- RIGHT: illustration -->
+    <div class="hero-right" aria-hidden="true">
+      <div class="circles" role="img" aria-label="Animated chef illustration">
+        <div class="circle-outer"></div>
+        <div class="circle-mid"></div>
+        <div class="circle-inner"></div>
+
+        <div class="circle-core" title="Chef">
+          <div class="chef" aria-hidden="true">👨‍🍳</div>
+        </div>
+
+       
+
+        <!-- wifi waves -->
+        <div class="waves" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- footer cluster icons -->
+    
+  </section>
+{% endblock %}

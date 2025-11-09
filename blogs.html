@@ -1,0 +1,337 @@
+{% extends "layout.html" %}
+
+{% block extra_css %}
+{{ super() }}
+<style>
+  :root {
+    --green-50: #f0fdf4;
+    --green-100: #dcfce7;
+    --green-300: #86efac;
+    --green-500: #22c55e;
+    --emerald-600: #059669;
+    --green-800: #166534;
+  }
+
+  body {
+    background: linear-gradient(to bottom right, var(--green-50), #ecfdf5, var(--green-50));
+    color: var(--green-800);
+    font-family: "Inter", sans-serif;
+    overflow-x: hidden;
+  }
+
+  .blog-container {
+    display: flex;
+    gap: 2.5rem;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 60px 40px;
+    margin-left: 240px;
+    margin-top: 60px;
+    position: relative;
+    z-index: 2;
+  }
+
+  /* 🌿 Floating Background Blobs */
+  .orb {
+    position: fixed;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    filter: blur(120px);
+    opacity: 0.2;
+    z-index: 0;
+    animation: floatBlob 18s ease-in-out infinite alternate;
+  }
+
+  .green1 {
+    background: radial-gradient(circle at 30% 30%, var(--green-500), var(--emerald-600));
+    top: -120px;
+    left: -120px;
+  }
+
+  .green2 {
+    background: radial-gradient(circle at 70% 70%, var(--emerald-600), var(--green-500));
+    bottom: -120px;
+    right: -120px;
+  }
+
+  .green3 {
+    background: radial-gradient(circle, var(--green-300), var(--emerald-600));
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0.1;
+  }
+
+  @keyframes floatBlob {
+    0% { transform: translateY(0) translateX(0); }
+    100% { transform: translateY(40px) translateX(40px); }
+  }
+
+  /* 🌿 Blog Form */
+  .blog-form {
+    flex: 1;
+    min-width: 340px;
+    max-width: 420px;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(18px);
+    border-radius: 20px;
+    padding: 32px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 5;
+    animation: fadeInLeft 1s ease forwards;
+  }
+
+  @keyframes fadeInLeft {
+    from { opacity: 0; transform: translateX(-40px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  .blog-form h4 {
+    color: var(--emerald-600);
+    font-weight: 700;
+  }
+
+  .blog-form input,
+  .blog-form textarea {
+    border-radius: 10px;
+    border: 1px solid var(--green-100);
+    padding: 12px;
+    font-size: 15px;
+    background: #f9fff9;
+    color: var(--green-800);
+    transition: all 0.3s ease;
+  }
+
+  .blog-form input:focus,
+  .blog-form textarea:focus {
+    outline: none;
+    border-color: var(--green-500);
+    box-shadow: 0 0 10px rgba(34, 197, 94, 0.4);
+    transform: scale(1.02);
+  }
+
+  .blog-form button {
+    background: linear-gradient(90deg, var(--green-500), var(--emerald-600));
+    border: none;
+    border-radius: 10px;
+    padding: 12px 16px;
+    color: white;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+
+  .blog-form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(34, 197, 94, 0.5);
+  }
+
+  /* 🌿 Blog Feed */
+  .blog-feed {
+    flex: 2;
+    min-width: 480px;
+    max-width: 700px;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(18px);
+    border-radius: 20px;
+    padding: 32px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    animation: fadeInRight 1s ease forwards;
+  }
+
+  @keyframes fadeInRight {
+    from { opacity: 0; transform: translateX(40px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  /* 🌿 Toggle Buttons */
+  .toggle-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 24px;
+  }
+
+  .toggle-btn {
+    background: rgba(240, 253, 244, 0.9);
+    border: 2px solid var(--green-500);
+    color: var(--green-800);
+    font-weight: 600;
+    padding: 10px 28px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .toggle-btn:hover {
+    background: rgba(34, 197, 94, 0.15);
+    transform: translateY(-2px);
+  }
+
+  .toggle-btn.active {
+    background: linear-gradient(90deg, var(--green-500), var(--emerald-600));
+    color: white;
+    box-shadow: 0 4px 15px rgba(34, 197, 94, 0.4);
+    transform: scale(1.05);
+  }
+
+  .blog-post {
+    background: rgba(240, 253, 244, 0.9);
+    border: 1px solid var(--green-100);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(22, 101, 52, 0.05);
+    transition: all 0.3s ease;
+  }
+
+  .blog-post:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(22, 101, 52, 0.15);
+  }
+
+  .blog-post h5 {
+    color: var(--emerald-600);
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  .blog-post small {
+    font-size: 13px;
+    color: #64748b;
+  }
+
+  .blog-post p {
+    margin-top: 8px;
+    font-size: 15px;
+    color: var(--green-800);
+    line-height: 1.6;
+  }
+
+  .btn-outline-success {
+    border: 1px solid var(--emerald-600);
+    color: var(--emerald-600);
+    transition: all 0.3s ease;
+  }
+
+  .btn-outline-success:hover {
+    background: var(--emerald-600);
+    color: white;
+    transform: scale(1.05);
+  }
+
+  hr {
+    border-top: 2px solid var(--green-100);
+    margin: 2rem 0;
+  }
+
+  @media (max-width: 992px) {
+    .blog-container {
+      margin-left: 0;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+    .blog-form,
+    .blog-feed {
+      width: 100%;
+      max-width: 95%;
+    }
+  }
+</style>
+{% endblock %}
+
+{% block body %}
+<div class="blog-container">
+  <div class="orb green1"></div>
+  <div class="orb green2"></div>
+  <div class="orb green3"></div>
+
+  <!-- Blog Form -->
+  <div class="blog-form">
+    <h4 class="fw-bold mb-3">🌿 Write a Blog</h4>
+    <form method="POST">
+      <div class="mb-3">
+        <label class="form-label">Title</label>
+        <input type="text" name="title" class="form-control" placeholder="Enter blog title" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Content</label>
+        <textarea name="content" class="form-control" rows="6" placeholder="Write your blog here..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-success fw-bold w-100">🌱 Post Blog</button>
+    </form>
+  </div>
+
+  <!-- Blog Feed -->
+  <div class="blog-feed">
+    <div class="toggle-buttons">
+      <button id="athleteBtn" class="toggle-btn active">🏋 Athlete Blogs</button>
+      <button id="generalBtn" class="toggle-btn">📰 General Blogs</button>
+    </div>
+
+    <!-- Athlete Blogs -->
+    <div id="athleteBlogs" class="blog-section">
+      {% if fitness_blogs %}
+        {% for blog in fitness_blogs %}
+        <div class="blog-post">
+          <h5>{{ blog.title }}</h5>
+          <small>By {{ blog.name }} • {{ blog.created_at }}</small>
+          <p>{{ blog.content }}</p>
+          {% if blog.user_id == user_id %}
+            <form action="/delete_blog/{{ blog.id }}" method="POST" class="mt-2">
+              <button type="submit" class="btn btn-sm btn-outline-success">🗑 Delete</button>
+            </form>
+          {% endif %}
+        </div>
+        {% endfor %}
+      {% else %}
+        <p class="text-muted">No athlete blogs yet.</p>
+      {% endif %}
+    </div>
+
+    <!-- General Blogs -->
+    <div id="generalBlogs" class="blog-section" style="display: none;">
+      {% if general_blogs %}
+        {% for blog in general_blogs %}
+        <div class="blog-post">
+          <h5>{{ blog.title }}</h5>
+          <small>By {{ blog.name }} • {{ blog.created_at }}</small>
+          <p>{{ blog.content }}</p>
+          {% if blog.user_id == user_id %}
+            <form action="/delete_blog/{{ blog.id }}" method="POST" class="mt-2">
+              <button type="submit" class="btn btn-sm btn-outline-success">🗑 Delete</button>
+            </form>
+          {% endif %}
+        </div>
+        {% endfor %}
+      {% else %}
+        <p class="text-muted">No general blogs yet.</p>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+<script>
+  const athleteBtn = document.getElementById("athleteBtn");
+  const generalBtn = document.getElementById("generalBtn");
+  const athleteBlogs = document.getElementById("athleteBlogs");
+  const generalBlogs = document.getElementById("generalBlogs");
+
+  athleteBtn.addEventListener("click", () => {
+    athleteBtn.classList.add("active");
+    generalBtn.classList.remove("active");
+    athleteBlogs.style.display = "block";
+    generalBlogs.style.display = "none";
+  });
+
+  generalBtn.addEventListener("click", () => {
+    generalBtn.classList.add("active");
+    athleteBtn.classList.remove("active");
+    generalBlogs.style.display = "block";
+    athleteBlogs.style.display = "none";
+  });
+</script>
+{% endblock %} 

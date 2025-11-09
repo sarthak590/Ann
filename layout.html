@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANN</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}" />
+
+  {% block extra_css %}{% endblock %}
+
+  <style>
+    :root {
+      --green-50: #f0fdf4;
+      --green-100: #dcfce7;
+      --green-400: #4ade80;
+      --green-500: #22c55e;
+      --green-600: #16a34a;
+      --green-700: #15803d;
+      --green-800: #166534;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      background-color: var(--green-50);
+      overflow-x: hidden;
+    }
+
+    /* 🌿 Unified Topbar + Sidebar Gradient */
+    .topbar {
+      background: linear-gradient(135deg, var(--green-700), var(--green-500));
+      color: black;
+      height: 60px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+    }
+
+    .sidebar {
+      position: fixed;
+      top: 60px;
+      left: 0;
+      height: calc(100vh - 60px);
+      width: 80px;
+      background: linear-gradient(180deg, var(--green-700), var(--green-500));
+      border-right: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 20px;
+      box-shadow: 4px 0 15px rgba(0, 0, 0, 0.08);
+      z-index: 900;
+    }
+
+    /* 🌿 Sidebar Links */
+    .sidebar a {
+      color: #ffffff;
+      text-decoration: none;
+      width: 60px;
+      height: 60px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      transition: all 0.3s ease;
+    }
+
+    .sidebar a svg {
+      width: 26px;
+      height: 26px;
+      stroke-width: 2.2;
+      stroke: #ffffff;
+      transition: transform 0.3s ease, stroke 0.3s ease;
+    }
+
+    .sidebar a:hover,
+    .sidebar a.active {
+      background-color: rgba(255, 255, 255, 0.15);
+      transform: scale(1.08);
+    }
+
+    .sidebar a:hover svg,
+    .sidebar a.active svg {
+      stroke: #f0fdf4;
+      transform: scale(1.2);
+    }
+
+    /* 🌱 Tooltip Popups */
+    .sidebar a::after {
+      content: attr(data-label);
+      position: absolute;
+      left: 75px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(22, 101, 52, 0.95);
+      color: #ffffff;
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 6px 10px;
+      border-radius: 6px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .sidebar a:hover::after {
+      opacity: 1;
+      transform: translateY(-50%) translateX(5px);
+    }
+
+    /* 🌿 Logout Button */
+    .logout-btn {
+      background: linear-gradient(90deg, var(--green-600), var(--green-400)); /* 🌿 Green gradient */
+      color: black; /* 🖤 Black text */
+      font-weight: 400;
+      font-size: 0.85rem; /* 📏 Slightly smaller text */
+      padding: 6px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      border: none;
+    }
+
+    .logout-btn:hover {
+      background: linear-gradient(90deg, var(--green-500), var(--green-300));
+      transform: scale(1.05);
+      color: black;
+    }
+
+    /* 🧩 Content Offset */
+    main,
+    .container {
+      margin-left: 100px;
+      padding-top: 80px;
+    }
+
+    @media (max-width: 768px) {
+      .sidebar {
+        width: 100%;
+        height: auto;
+        flex-direction: row;
+        justify-content: space-around;
+        background: linear-gradient(90deg, var(--green-700), var(--green-500));
+        padding: 10px 0;
+      }
+
+      .sidebar a::after {
+        display: none;
+      }
+
+      main,
+      .container {
+        margin-left: 0;
+        padding-top: 120px;
+      }
+    }
+
+    /* 🌿 Floating Chatbot */
+    #chatbot-button {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: linear-gradient(90deg, #16a34a, #22c55e);
+      color: white;
+      font-size: 1.6rem;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s ease;
+      z-index: 10000;
+    }
+
+    #chatbot-button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    #chatbot-popup {
+      position: fixed;
+      bottom: 100px;
+      right: 30px;
+      width: 350px;
+      max-height: 500px;
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+      z-index: 9999;
+      animation: fadeUp 0.3s ease;
+    }
+
+    .chat-header {
+      background: linear-gradient(90deg, var(--green-700), var(--green-500));
+      color: white;
+      font-weight: 600;
+      padding: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .chat-header .close-btn {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.4rem;
+      cursor: pointer;
+    }
+
+    .chat-body {
+      flex: 1;
+      padding: 10px;
+      background: #f0fdf4;
+      overflow-y: auto;
+    }
+
+    .chat-message {
+      margin-bottom: 10px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .chat-message.user {
+      align-items: flex-end;
+    }
+
+    .chat-message.bot {
+      align-items: flex-start;
+    }
+
+    .message-bubble {
+      max-width: 75%;
+      padding: 10px 14px;
+      border-radius: 16px;
+      line-height: 1.4;
+      font-size: 0.95rem;
+    }
+
+    .user .message-bubble {
+      background: #dcfce7;
+      color: #166534;
+      border-top-right-radius: 0;
+    }
+
+    .bot .message-bubble {
+      background: #ffffff;
+      border: 1px solid #bbf7d0;
+      border-top-left-radius: 0;
+    }
+
+    .chat-input {
+      display: flex;
+      border-top: 1px solid #e5e5e5;
+    }
+
+    .chat-input input {
+      flex: 1;
+      border: none;
+      padding: 10px;
+      font-size: 1rem;
+      outline: none;
+    }
+
+    .chat-input button {
+      background: #16a34a;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .chat-input button:hover {
+      background: #15803d;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- 🌿 Topbar -->
+  <nav class="topbar d-flex justify-content-between align-items-center px-4">
+    <h4 class="m-0 fw-bold text-white" style="text-transform: uppercase;">
+      {% if name %}{{ name }}{% else %}ANN{% endif %}
+    </h4>
+    <p class="text-light m-0">Explore ANN’s features and take charge of your nutrition goals!</p>
+    <a href="/logout" class="logout-btn">Log Out</a>
+  </nav>
+
+  <!-- 🍃 Sidebar -->
+  <div class="sidebar">
+    <a href="/home" class="{% if request.path == '/home' %}active{% endif %}" data-label="Home"><i data-lucide="home"></i></a>
+    <a href="/recommended" class="{% if request.path == '/recommended' %}active{% endif %}" data-label="Recommended"><i data-lucide="apple"></i></a>
+    <a href="/create_your_own" class="{% if request.path == '/create_your_own' %}active{% endif %}" data-label="AI Recipes"><i data-lucide="sparkles"></i></a>
+    <a href="/track_calories" class="{% if request.path == '/track_calories' %}active{% endif %}" data-label="Calorie Tracker"><i data-lucide="activity"></i></a>
+    <a href="/blogs" class="{% if request.path == '/blogs' %}active{% endif %}" data-label="Blogs"><i data-lucide="file-text"></i></a>
+    <a href="/email_recipe" class="{% if request.path == '/email_recipe' %}active{% endif %}" data-label="Saved Recipes"><i data-lucide="bookmark-check"></i></a>
+    <a href="/user_info" class="{% if request.path == '/user_info' %}active{% endif %}" data-label="Profile"><i data-lucide="user"></i></a>
+  </div>
+
+  <main class="container py-5 text-center">
+    {% block main %}{% endblock %}
+  </main>
+
+  <div class="container">
+    {% block body %}{% endblock %}
+  </div>
+
+  <!-- 🌿 Chatbot -->
+  <div id="chatbot-button" onclick="toggleChat()">💬</div>
+
+  <div id="chatbot-popup">
+    <div class="chat-header">
+      <span>ANN – Your Fitness Buddy 🧠</span>
+      <button class="close-btn" onclick="toggleChat()">×</button>
+    </div>
+    <div class="chat-body" id="chat-body">
+      <div class="chat-message bot">
+        <div class="message-bubble">Hey there! 👋 I'm ANN — your fitness and diet assistant. How can I help you today?</div>
+      </div>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="chat-input-field" placeholder="Ask me about diet, workouts, or recipes...">
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+
+    function toggleChat() {
+      const popup = document.getElementById("chatbot-popup");
+      popup.style.display = (popup.style.display === "flex") ? "none" : "flex";
+    }
+
+    async function sendMessage() {
+      const inputField = document.getElementById("chat-input-field");
+      const chatBody = document.getElementById("chat-body");
+      const userText = inputField.value.trim();
+      if (!userText) return;
+
+      const userMsg = document.createElement("div");
+      userMsg.classList.add("chat-message", "user");
+      userMsg.innerHTML = `<div class="message-bubble">${userText}</div>`;
+      chatBody.appendChild(userMsg);
+      inputField.value = "";
+      chatBody.scrollTop = chatBody.scrollHeight;
+
+      const res = await fetch("/get_response", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ message: userText })
+      });
+
+      const data = await res.json();
+
+      const botMsg = document.createElement("div");
+      botMsg.classList.add("chat-message", "bot");
+      botMsg.innerHTML = `<div class="message-bubble">${data.response}</div>`;
+      chatBody.appendChild(botMsg);
+      chatBody.scrollTop = chatBody.scrollHeight;
+    }
+
+    document.addEventListener("keypress", function (e) {
+      if (e.key === "Enter" && document.activeElement.id === "chat-input-field") {
+        e.preventDefault();
+        sendMessage();
+      }
+    });
+  </script>
+</body>
+</html>

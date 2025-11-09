@@ -1,0 +1,1029 @@
+﻿Food Items,Veg/Non-Veg,Category,kcal (per 100g),Protein (g),Goal,Cravings,Region
+Butternaan,Veg,Bread,300,7,Weight Gain,No,Indian
+Cupcake,Veg,Dessert,200,2,Weight Gain,No,Western
+Donuts,Veg,Dessert,250,3,Weight Gain,Yes,Western
+French Fries,Veg,Snack,312,3.4,Weight Gain,Yes,Western
+Garlic Bread,Veg,Bread,200,4,Weight Gain,No,Western
+Grilled Cheese Sandwich,Veg,Fast Food (Sandwich),400,12,Weight Gain,Yes,International
+Hot Dog,Veg,Fast Food (Sandwich),290,10,Weight Gain,No,International
+Ice Cream,Veg,Dessert,207,3.5,Weight Gain,No,International
+Lobster Roll Sandwich,Veg,Fast Food (Sandwich),450,20,Muscle Gain,Yes,International
+Onion Rings,Veg,Snack,275,3,Weight Gain,No,International
+Red Velvet Cake,Veg,Dessert,293,5.45,Weight Gain,No,International
+Strawberry Shortcake,Veg,Dessert,250,3,Weight Gain,No,International
+Vada Pav,Veg,Fast Food (Sandwich),304,9.17,Weight Gain,No,International
+Waffles,Veg,Dessert,220,13,Weight Gain,No,International
+Hot tea (Garam Chai),Veg,Beverage,16.14,0.39,Weight Loss,No,International
+Instant coffee,Veg,Beverage,23.16,0.64,Weight Loss,No,International
+Espreso coffee,Veg,Beverage,51.54,1.75,Weight Loss,No,International
+Iced tea,Veg,Beverage,10.34,0.03,Weight Loss,No,International
+Raw mango drink (Aam panna),Veg,Beverage,35.92,0.16,Weight Loss,No,International
+Fruit Punch (with fresh juices),Veg,Beverage,36.12,0.14,Weight Loss,No,International
+Fruit Punch (with squashes),Veg,Beverage,23.13,0.07,Weight Loss,No,International
+Lemonade,Veg,Beverage,20.8,0.03,Weight Loss,No,International
+Lem-o-gin,Veg,Beverage,21.52,0.08,Weight Loss,No,International
+Cumin infused water (Jeere/Zeere ka pani),Veg,Beverage,9.09,0.17,Weight Loss,No,International
+Coco pine cooler,Veg,Beverage,32.75,0.56,Weight Loss,No,International
+Summer cooler,Veg,Beverage,22.43,0.37,Weight Loss,No,International
+Hot cocoa,Veg,Beverage,90.1,3.36,Weight Loss,No,International
+Cold coffee with ice cream,Veg,Beverage,67.85,1.57,Weight Loss,No,International
+Banana milkshake (Kele milkshake),Veg,Beverage,65.31,1.84,Weight Loss,No,International
+Mango milkshake (Aam milkshake),Veg,Beverage,56.9,1.73,Weight Loss,No,International
+Pineapple milkshake (Ananas milkshake),Veg,Beverage,55.72,1.66,Weight Loss,No,International
+Orange milkshake (Narangi milkshake),Veg,Beverage,57.42,1.86,Weight Loss,No,International
+Egg nog,Non-Veg,Protein-rich,97.14,4.78,Weight Loss,No,International
+Sweet Lassi (Meethi lassi),Veg,Dessert,35.66,1.29,Weight Loss,No,International
+Lassi (salted),Veg,Beverage,18.84,1.35,Weight Loss,No,International
+Cheese and chilli sandwich ,Veg,Fast Food (Sandwich),218.11,6.8,Weight Gain,Yes,International
+Egg sandwich (Ande ka sandwich),Non-Veg,Fast Food (Sandwich),285.96,8.69,Weight Gain,Yes,International
+Cucumber sandwich (Kheere ka sandwich),Veg,Fast Food (Sandwich),188.6,4.8,Maintain,Yes,International
+Cheese and pineapple sandwich (Cheese aur ananas ka sandwich),Veg,Fast Food (Sandwich),257.71,8.2,Weight Gain,Yes,International
+Cheese and tomato sandwich (Cheese aur tamatar ke sandwich),Veg,Fast Food (Sandwich),243.32,7.92,Weight Gain,Yes,International
+Chicken sandwich,Non-Veg,Fast Food (Sandwich),253.27,13.12,Weight Gain,Yes,International
+Peanut and tomato sandwich (Moongfali aur tamatar ka sandwich),Veg,Fast Food (Sandwich),291.43,9.53,Weight Gain,Yes,Indian
+Rainbow sandwich,Veg,Fast Food (Sandwich),272.75,7.75,Weight Gain,Yes,International
+Club sandwich ,Veg,Fast Food (Sandwich),235.32,7.31,Weight Gain,Yes,International
+Vegetarian club sandwich,Veg,Fast Food (Sandwich),198.33,5.45,Maintain,Yes,International
+Pin wheel sandwich,Veg,Fast Food (Sandwich),311.52,8.77,Weight Gain,Yes,International
+Carrot apple sandwich (Gajar aur seb ka sandwich),Veg,Fast Food (Sandwich),214.11,5.3,Weight Gain,Yes,International
+Salami sandwich,Veg,Fast Food (Sandwich),255.59,8.7,Weight Gain,Yes,International
+Vegetable and mayonnaise sandwich,Veg,Fast Food (Sandwich),244.26,4.47,Weight Gain,Yes,International
+Egg and tomato sandwich (Ande aur tamatar ka sandwich),Non-Veg,Fast Food (Sandwich),222.11,7.66,Weight Gain,Yes,International
+Sweet open sandwich,Veg,Fast Food (Sandwich),244.25,4.99,Weight Gain,Yes,International
+Mushroom and cheese sandwich (toasted),Veg,Fast Food (Sandwich),227.42,7.79,Weight Gain,Yes,International
+Cheese and tomato sandwich (toasted) (Cheese aur tamatar ke sandwich (toasted)),Veg,Fast Food (Sandwich),224.58,6.82,Weight Gain,Yes,International
+Pea potato sandwich (toasted) (Matar aloo ka sandwich),Veg,Fast Food (Sandwich),164.9,4.6,Maintain,Yes,International
+Paneer pea sandwich (toasted) (Paneer matar ka sandwich),Veg,Fast Food (Sandwich),249.56,12.4,Weight Gain,Yes,Indian
+Chicken sandwich (toasted),Non-Veg,Fast Food (Sandwich),167.37,12.08,Maintain,Yes,International
+Pea keema sandwich (toasted) (Matar aur keema ka sandwich),Veg,Fast Food (Sandwich),171.78,11.06,Maintain,Yes,International
+Classic club sandwich,Veg,Fast Food (Sandwich),200.83,6.74,Weight Gain,Yes,International
+Sesame toast,Veg,Snack,495.19,1.9,Weight Gain,No,International
+Cracked wheat porridge (Meetha daliya),Veg,Grain-based (Meal),81.57,2.64,Weight Loss,No,Indian
+Semolina porridge (Suji/Rava daliya),Veg,Grain-based (Meal),100.89,3.75,Maintain,No,Indian
+Oatmeal Porridge,Veg,Grain-based (Meal),72.85,2.6,Weight Loss,No,International
+Cornflakes with milk,Veg,Grain-based ,117.33,3.59,Maintain,No,International
+Rice flakes (Chiwda/Aval),Veg,Grain-based ,112.44,3.62,Maintain,No,International
+Wheat flakes,Veg,Grain-based ,112.44,3.62,Maintain,No,International
+Murmura (Puffed rice),Veg,Grain-based ,113.32,3.62,Maintain,No,International
+Puffed wheat (Murmure/Moori),Veg,Grain-based ,113.32,3.62,Maintain,No,International
+Boiled egg (Ubla anda),Non-Veg,Protein-rich,45.35,4.43,Weight Loss,No,International
+Fried Egg ,Non-Veg,Protein-rich,223.67,11.59,Weight Gain,No,International
+Poached egg,Non-Veg,Protein-rich,123.87,11.98,Maintain,No,International
+Scrambled egg (Ande ki bhurji),Non-Veg,Protein-rich,155.97,10.29,Maintain,No,International
+Baked egg ,Non-Veg,Protein-rich,218.85,11.88,Weight Gain,No,International
+Plain omelette/omlet,Veg,Protein-rich,272.41,9.66,Weight Gain,No,International
+Stuffed egg omelette/omlet,Non-Veg,Protein-rich,203.51,8.6,Weight Gain,No,International
+Pancake,Veg,Dessert,203.36,5.68,Weight Gain,No,Western
+Keema pancake,Veg,Dessert,176.27,9.01,Maintain,No,Western
+Vegetable pancake,Veg,Dessert,125.18,3.87,Maintain,No,Western
+Jam and fruit pancake,Veg,Dessert,162.02,3.79,Maintain,No,Western
+Khoa and coconut pancake,Veg,Dessert,271.98,6.98,Weight Gain,No,Western
+Brown stock,Veg,Stock(Sauce),21.32,1.95,Weight Loss,No,International
+Vegetable stock,Veg,Stock(Soup),17.6,0.3,Weight Loss,No,International
+Chicken stock,Non-Veg,Protein-rich,29.88,3.69,Weight Loss,No,International
+Clear tomato soup (Tamatar ka soup),Veg,Soup (Light Meal),80.07,4.79,Weight Loss,No,International
+Lentil soup,Veg,Soup (Light Meal),31.17,9.65,Weight Loss,No,International
+Chicken consomme (Clear chicken soup),Non-Veg,Protein-rich,47.94,11.47,Weight Loss,No,Continental
+Cream of tomato soup,Veg,Soup (Light Meal),97.81,4.61,Weight Loss,No,International
+Cream of green peas soup,Veg,Soup (Light Meal),127.84,7.13,Maintain,No,International
+Cream of spinach soup,Veg,Soup (Light Meal),100.54,5.21,Maintain,No,International
+Cream of mixed vegetable soup,Veg,Soup (Light Meal),59.65,6.84,Weight Loss,No,International
+Cream of mushroom soup,Veg,Soup (Light Meal),117.28,6.64,Maintain,No,International
+Chicken sweet corn soup,Non-Veg,Dessert(Soup),28.32,14.48,Weight Loss,No,International
+Minestrone soup,Veg,Soup (Light Meal),42.66,9.3,Weight Loss,No,International
+Egg drop soup,Non-Veg,Protein-rich,26.64,12.93,Weight Loss,No,International
+Chinese cabbage and meat ball soup,Non-Veg,Protein-rich,484.31,5.21,Weight Gain,No,International
+French onion soup,Veg,Soup (Light Meal),55.61,11.41,Weight Loss,No,International
+Hot and sour soup,Veg,Soup (Light Meal),31.51,3.12,Weight Loss,No,International
+Talaumein soup,Veg,Soup (Light Meal),35.63,10.12,Weight Loss,No,International
+Cold cucumber soup (Thanda kheere ka soup),Veg,Soup (Light Meal),48.03,2.99,Weight Loss,No,International
+Cold summer garden soup,Veg,Soup (Light Meal),49.19,8.57,Weight Loss,No,International
+Chapati/Roti,Veg,Grain-based (Meal),202.31,5.88,Weight Gain,No,Indian
+Plain parantha/paratha,Veg,Bread(Meal),298.3,5.06,Weight Gain,No,Indian
+Potato parantha/paratha (Aloo ka parantha/paratha),Veg,Bread(Meal),205.04,3.7,Weight Gain,No,Indian
+Radish parantha/paratha (Mooli ka parantha/paratha),Veg,Bread(Meal),183.52,3.3,Maintain,No,Indian
+Cauliflower parantha/paratha (Phoolgobhi ka parantha/paratha),Veg,Bread(Meal),178.07,3.73,Maintain,No,Indian
+Dal parantha/paratha,Veg,Bread(Meal),268.24,6.78,Weight Gain,No,Indian
+Sprouted moong parantha/paratha,Veg,Bread(Meal),228.59,4.29,Weight Gain,No,Indian
+Pea parantha/paratha (Matar ka parantha/paratha),Veg,Bread(Meal),190.73,5.59,Maintain,No,Indian
+Keema parantha/paratha,Veg,Bread(Meal),238.09,9.41,Weight Gain,No,Indian
+Paneer parantha/paratha,Veg,Bread(Meal),262.97,7.98,Weight Gain,No,Indian
+Besan and spinach parantha/paratha (Besan aur palak ka parantha/paratha),Veg,Bread(Meal),216.49,5.54,Weight Gain,No,Indian
+Poori,Veg,Bread(Meal),737.63,1.35,Weight Gain,No,International
+Spinach poori (Palak poori),Veg,Bread(Meal),684.25,1.42,Weight Gain,No,International
+Methi poori,Veg,Bread(Meal),710.02,1.45,Weight Gain,No,International
+Dal stuffed poori,Veg,Bread(Meal),785.16,2.08,Weight Gain,No,Indian
+Potato stuffed poori (Aloo ki poori),Veg,Bread(Meal),776.74,1.52,Weight Gain,No,International
+Tandoori parantha/paratha,Veg,Bread(Meal),295.37,5.08,Weight Gain,No,Indian
+Boiled rice (Uble chawal),Veg,Grain-based (Meal),117.19,2.6,Maintain,No,International
+Plain pulao,Veg,Cereal-based(Meal),140.21,2.34,Maintain,No,Indian
+Mixed vegetable pulao,Veg,Cereal-based(Meal),113.05,2.72,Maintain,No,Indian
+Mushroom pulao,Veg,Cereal-based(Meal),124.29,2.52,Maintain,No,Indian
+Sprouted moong pulao,Veg,Cereal-based(Meal),112.97,2.19,Maintain,No,Indian
+Paneer pulao,Veg,Cereal-based(Meal),581.91,1.98,Weight Gain,No,Indian
+Peanut pulao ,Veg,Cereal-based(Meal),193.28,5.32,Maintain,No,Indian
+Navratan pulao,Veg,Cereal-based(Meal),261.71,6.2,Weight Gain,No,Indian
+Green chickpeas pulao (Choliya pulao/Hare chane ka pulao),Veg,Cereal-based(Meal),173.43,4.88,Maintain,No,Indian
+Mutton biryani/biriyani,Non-Veg,Cereal-based(Meal),190.76,7.38,Maintain,Yes,Indian
+Vegetable biryani/biriyani,Veg,Cereal-based(Meal),174.61,3.16,Maintain,Yes,Indian
+"Lemon rice (Pulihora, Elumichai sadam, Chitranna)",Veg,Cereal-based(Meal),176.3,4.26,Maintain,No,International
+Sweet rice (Meethe chawal),Veg,Dessert,215.41,2.1,Weight Gain,No,International
+Curd rice (Dahi bhaat/Dahi chawal/ Perugu annam/Daddojanam/Thayir saadam),Veg,Grain-based (Meal),195.74,5.75,Maintain,No,International
+Tamarind rice (Chintapandu pulihora/Puliyodharai/Puli sadam/Huli anna),Veg,Grain-based (Meal),373.04,7.45,Weight Gain,No,International
+Spanish rice,Veg,Grain-based (Meal),164.24,4.19,Maintain,No,International
+Chinese fried rice,Veg,Grain-based (Meal),120.58,4.05,Maintain,No,International
+Macroni cheese pie,Veg,Fast Food,170.63,5.85,Maintain,No,Western
+Vegetable chowmein,Veg,Fast Food,129.71,3.07,Maintain,No,International
+Chicken chowmein,Non-Veg,Protein-rich(Fast Food),151.33,6.33,Maintain,No,International
+Cheese noodle ring,Veg,Fast Food,133.67,6.22,Maintain,Yes,International
+Spaghetti and cheese balls in tomato sauce,Veg,Main Course(Pasta Dish),508.32,2.41,Weight Gain,No,Continental
+Penne platter,Veg,Main Course(Pasta Dish),177.4,5.04,Maintain,No,Continental
+Pasta hot pot,Veg,Main Course(Pasta Dish),125.17,5.84,Maintain,Yes,International
+Chicken lasagne,Non-Veg,Protein-rich(Fast Food),187.49,10.45,Maintain,No,International
+Fettuccine with spinach sauce,Veg,Main Course(Pasta Dish),129.21,3.1,Maintain,No,Continental
+Naan,Veg,Bread(Meal),286.45,8.05,Weight Gain,No,Indian
+Bhatura,Veg,Bread(Meal),793.2,1.63,Weight Gain,No,International
+Idli,Veg,Breakfast,137.54,4.64,Maintain,No,Indian
+Masala dosa,Veg,Breakfast,164.58,3.29,Maintain,No,Indian
+Semolina dosa (Suji/Rava dosa),Veg,Breakfast,227.05,7.3,Weight Gain,No,Indian
+Onion tomato uttapam,Veg,Breakfast,462.02,1.91,Weight Gain,No,International
+Paneer kaathi roll,Veg,Fast Food (Sandwich),285.94,6.92,Weight Gain,Yes,Indian
+Makki ki roti,Veg,Grain-based (Meal),263.97,3.49,Weight Gain,No,Indian
+Washed moong dal (Dhuli moong ki dal),Veg,Cereal-based(Meal),50,2.68,Weight Loss,No,Indian
+Washed urad dal (Dhuli urad ki dal),Veg,Cereal-based(Meal),61.32,2.51,Weight Loss,No,Indian
+Split bengal gram with bottle gourd (Channa dal with ghiya/lauki),Veg,Cereal-based(Meal),73.25,2.79,Weight Loss,No,Indian
+Dry washed urad,Veg,Cereal-based(Meal),124.71,6.85,Maintain,No,International
+Mixed dal,Veg,Cereal-based(Meal),61.93,2.51,Weight Loss,No,Indian
+Whole moong (Moong ki dal),Veg,Cereal-based(Meal),53.7,2.25,Weight Loss,No,Indian
+Whole masoor (Masoor ki dal),Veg,Cereal-based(Meal),54.05,2.28,Weight Loss,No,Indian
+Whole moth (Moth ki dal),Veg,Cereal-based(Meal),55,2.01,Weight Loss,No,Indian
+Whole urad (Urad ki dal),Veg,Cereal-based(Meal),53.8,2.21,Weight Loss,No,Indian
+Moti mahal dal (Urad rajmah mix dal),Veg,Cereal-based(Meal),103.13,3.93,Maintain,No,Indian
+Black channa curry/Bengal gram curry (Kale chane ki curry),Veg,Cereal-based(Meal),140.68,5.67,Maintain,No,International
+Chickpeas curry (Safed channa curry),Veg,Cereal-based(Meal),163.43,6.1,Maintain,No,International
+Lobia curry,Veg,Main Course,148.99,6.06,Maintain,No,International
+Soyabean curry,Veg,Main Course,163.28,10.43,Maintain,No,International
+Kidney bean curry (Rajmah curry),Veg,Main Course,143.73,5.95,Maintain,No,International
+Sambar,Veg,Main Course,96.92,3.35,Weight Loss,No,International
+Besan kadhi with pakodies,Veg,Main Course,403.35,1.64,Weight Gain,No,International
+Khatta channa,Veg,Main Course,202.57,6.3,Weight Gain,No,International
+Sprouted moong dal chat,Veg,Main Course,32.47,1.35,Weight Loss,No,Indian
+Potato cauliflower (Aloo gobhi),Veg,Main Course,106.18,1.9,Maintain,No,International
+Potato capsicum (Shimla mirch aloo),Veg,Main Course,125.53,1.41,Maintain,No,International
+Cabbage and peas (Pattagobhi aur matar),Veg,Main Course,63.88,3.24,Weight Loss,No,International
+Carrot and fenugreek leaves (Gajar methi),Veg,Main Course,61.92,2.1,Weight Loss,No,International
+Potato fenugreek (Aloo methi),Veg,Main Course,135.15,2.25,Maintain,No,International
+Brinjal bhartha (Baingan ka bhartha),Veg,Main Course,65.12,1.38,Weight Loss,No,International
+Dry potato (Sookhe aloo),Veg,Main Course,103.15,1.62,Maintain,No,International
+Beans with coconut (Nariyal aur sem/phali; Beans thoran),Veg,Main Course,131.63,2.62,Maintain,No,International
+Cauliflower with coconut (Nariyal ke saath phoolgobhi),Veg,Main Course,132.11,2.64,Maintain,No,International
+Carrot and cabbage with coconut (Nariyal ke saath pattagobhi aur gajar),Veg,Main Course,106.61,1.82,Maintain,No,International
+Raw turnip with coconut ,Veg,Main Course,132.15,1.8,Maintain,No,International
+Raw papaya with coconut (Papaya thoran),Veg,Main Course,132.75,1.54,Maintain,No,International
+Stuffed okra (Bharwa bhindi),Veg,Main Course,94.34,2.08,Weight Loss,No,International
+Stuffed round gourd (Bharwa tinde),Veg,Main Course,72.8,1.1,Weight Loss,No,International
+Stuffed capsicum (Bharwa shimla mirch),Veg,Main Course,90.94,1.34,Weight Loss,No,International
+Stuffed brinjal (Bharwa baingan),Veg,Main Course,93,1.53,Weight Loss,No,International
+Stuffed tomatoes (Bharwa tamatar),Veg,Main Course,93.35,3.28,Weight Loss,No,International
+Pea potato curry (Aloo matar),Veg,Main Course,100.92,3.48,Maintain,No,International
+Pea paneer curry (Matar paneer),Veg,Main Course,134.83,6.61,Maintain,No,Indian
+Pea mushroom curry (Matar mushroom),Veg,Main Course,93.3,3.87,Weight Loss,No,International
+Pea curry (Matar ki sabzi),Veg,Main Course,102.99,4.51,Maintain,No,International
+Pea vadi curry,Veg,Main Course,101.95,4.64,Maintain,No,International
+Paneer curry,Veg,Main Course,176.52,7.8,Maintain,No,Indian
+Lotus stem curry (Kamal kakdi curry),Veg,Main Course,110.34,1.53,Maintain,No,International
+Gravy for kofta,Veg,Main Course,125.59,1.75,Maintain,No,International
+Pea kofta curry (Matar kofta curry),Veg,Main Course,595.66,2.01,Weight Gain,No,International
+Spinach kofta curry (Palak kofta curry),Veg,Main Course,571.78,1.09,Weight Gain,No,International
+Paneer kofta curry,Veg,Main Course,670.91,2.39,Weight Gain,No,Indian
+Lotus stem kofta curry (Kamal kakdi kofta curry),Veg,Main Course,633.56,0.96,Weight Gain,No,International
+Raw banana kofta curry (Kela kofta curry),Veg,Main Course,627.27,0.62,Weight Gain,No,International
+Cauliflower kofta curry (Phoolgobhi kofta curry),Veg,Main Course,641.1,1.04,Weight Gain,No,International
+Cabbage kofta curry (Pattagobhi kofta curry),Veg,Main Course,639.81,0.98,Weight Gain,No,International
+Ghiya/Lauki Kofta Curry,Veg,Main Course,638.71,0.89,Weight Gain,No,International
+Spinach paneer kofta curry (Palak paneer kofta curry),Veg,Main Course,606.03,1.43,Weight Gain,No,Indian
+Vegetarian egg kofta curry,Non-Veg,Main Course,627.41,1.33,Weight Gain,No,International
+Baked vegetables,Veg,Main Course,88.99,3.67,Weight Loss,No,International
+Cauliflower musallam (Phoolgobhi musallam),Veg,Main Course,58.83,1.89,Weight Loss,No,International
+Baked vegetables with spinach ,Veg,Main Course,77.79,3.22,Weight Loss,No,International
+Baked potato with skin ,Veg,Main Course,135.77,3.43,Maintain,No,International
+Shepherd's pie (vegetarian),Veg,Main Course,135.63,5.04,Maintain,No,Western
+Baked brinjal in tomato sauce,Veg,Main Course,38.63,1.58,Weight Loss,No,International
+Dum aloo,Veg,Main Course,682.33,0.7,Weight Gain,No,International
+Spinach paneer (Palak paneer),Veg,Main Course,77.68,4.03,Weight Loss,No,Indian
+Methi chaman,Veg,Main Course,475.62,1.54,Weight Gain,No,International
+Sarson ka saag,Veg,Main Course,87.84,3,Weight Loss,No,International
+Jackfruit sabzi (Kathal ki sabzi),Veg,Main Course,625.4,0.69,Weight Gain,No,International
+Avial,Veg,Main Course,124.56,2.46,Maintain,No,International
+Al yakhani,Veg,Main Course,147.54,2.86,Maintain,No,International
+Shahi paneer,Veg,Main Course,156.5,5.06,Maintain,No,Indian
+Paneer in butter sauce,Veg,Main Course,145.61,6.99,Maintain,No,Indian
+Methi malai paneer,Veg,Main Course,194.98,7.34,Maintain,No,Indian
+Chilli paneer,Veg,Main Course,777.51,2.1,Weight Gain,No,Indian
+Paneer makhana korma,Veg,Main Course,775.82,3.24,Weight Gain,No,Indian
+Kadhai Paneer,Veg,Main Course,107.99,4.33,Maintain,No,Indian
+Roghan josh,Veg,Main Course,139.59,9.56,Maintain,No,International
+Spinach mutton (Palak mutton),Non-Veg,Main Course,80.32,5.74,Weight Loss,No,International
+Pea keema curry (Matar keema ki sabzi),Veg,Main Course,133,8.43,Maintain,No,International
+Keema kofta curry,Veg,Main Course,154.45,9.77,Maintain,No,International
+Kashmiri mutton koftas (Gushtaba),Non-Veg,Main Course,97.42,6.33,Weight Loss,No,International
+Mutton yakhni,Non-Veg,Main Course,104.13,8.27,Maintain,No,International
+Chicken yakhni,Non-Veg,Protein-rich,99,10.66,Weight Loss,No,International
+Mutton do piaza,Non-Veg,Main Course,183.3,9.39,Maintain,No,International
+Mutton chops,Non-Veg,Main Course,663.64,4.03,Weight Gain,No,International
+Shammi kebab,Veg,Main Course,685.69,4.52,Weight Gain,No,International
+Scotch egg,Non-Veg,Main Course(Protein-rich),676.89,4.05,Weight Gain,No,International
+Shepherd's pie (with minced meat),Non-Veg,Main Course(Protein-rich),142.78,7.45,Maintain,No,Western
+Chicken curry,Non-Veg,Main Course(Protein-rich),129.22,11.79,Maintain,No,International
+Tandoori chicken,Non-Veg,Main Course(Protein-rich),145.2,16.26,Muscle Gain,No,Indian
+Butter chicken,Non-Veg,Main Course(Protein-rich),137,10.92,Maintain,No,International
+Chicken kebab,Non-Veg,Main Course(Protein-rich),729.41,3.71,Weight Gain,No,International
+Chilli chicken,Non-Veg,Main Course(Protein-rich),198.83,9.57,Maintain,No,International
+Fried chicken with tomato sauce (Fried chicken tamatar ki chutney kay saath),Non-Veg,Main Course(Protein-rich),125.03,11.48,Maintain,No,Indian
+Fish curry (Machli curry),Non-Veg,Main Course(Protein-rich),111.13,8.76,Maintain,No,International
+Fried fish (Indian style) (Tali hui machli),Non-Veg,Main Course(Protein-rich),658.54,4.35,Weight Gain,No,International
+Fried fish and Chips (English Style) (Tali hui machli aur chips),Non-Veg,Main Course(Protein-rich),651.75,3.36,Weight Gain,Yes,International
+Tomato fish,Non-Veg,Main Course(Protein-rich),489.79,2.39,Weight Gain,No,International
+Baked fish with cheese sauce,Non-Veg,Main Course(Protein-rich),113.96,8.64,Maintain,No,International
+Fish tikka,Non-Veg,Main Course(Protein-rich),117.33,16,Muscle Gain,No,International
+Tandoori fish,Non-Veg,Main Course(Protein-rich),95.98,11.19,Weight Loss,No,Indian
+"Paneer, apple and pineapple salad",Veg,Appetizer(Salad),95.08,3.88,Weight Loss,No,Indian
+Russian salad,Veg,Appetizer(Salad),114.83,4.26,Maintain,No,International
+Pasta salad,Veg,Appetizer(Salad),190.36,4.15,Maintain,Yes,International
+Deviled egg,Non-Veg,Appetizer,98.56,4.97,Weight Loss,No,International
+Hawain salad,Veg,Appetizer(Salad),175.23,4.27,Maintain,No,International
+Mixed pulse and vegetable salad,Veg,Salad,83.12,4.74,Weight Loss,No,International
+Sprouted moong salad ,Veg,Salad,37.81,2.29,Weight Loss,No,Indian
+Tossed salad,Veg,Salad,62.96,1.02,Weight Loss,No,International
+Mixed vegetable salad with curd sauce,Veg,Salad,60.28,4.23,Weight Loss,No,International
+Potato salad (Aloo ka salaad),Veg,Salad,89.91,1.4,Weight Loss,No,International
+Waldroff salad,Veg,Salad,141.75,1.47,Maintain,No,International
+Coleslaw,Veg,Breakfast,76.71,1.24,Weight Loss,No,International
+Fruit salad (Phalon ka salaad),Veg,Appetizer(Salad),78.14,0.91,Weight Loss,No,International
+Tomato onion raita (Tamatar aur pyaaz ka raita),Veg,Appetizer(Salad),59,3.74,Weight Loss,No,International
+Peanut raita (Mungfali ka raita),Veg,Appetizer(Salad),150.39,8.59,Maintain,No,International
+Sprouted moong raita ,Veg,Appetizer(Salad),60.89,4.62,Weight Loss,No,Indian
+Bottle gourd raita (Ghiya/Lauki ka raita),Veg,Appetizer(Salad),56.31,3.98,Weight Loss,No,International
+Cucumber raita (Kheere ka raita),Veg,Appetizer(Salad),59.13,4.04,Weight Loss,No,International
+Carrot and spinach raita (Gajar aur palak ka raita),Veg,Appetizer(Salad),56.83,4,Weight Loss,No,International
+Mint raita (Pudinay ka raita),Veg,Appetizer(Salad),77.59,5.64,Weight Loss,No,International
+Potato raita (Aloo ka raita),Veg,Appetizer(Salad),75.38,4.22,Weight Loss,No,International
+Boondi raita,Veg,Appetizer(Salad),687.72,2.19,Weight Gain,No,International
+Sweet raita (Meetha raita),Veg,Dessert/Sweet Dish,99.24,3.24,Weight Loss,No,International
+Dahi vadas/Dahi bhalla,Veg,Dessert/Sweet Dish,667.73,2.96,Weight Gain,No,International
+Gunjia,Veg,Dessert/Sweet Dish,667.34,2.98,Weight Gain,No,International
+Saunth/Sonth chutney with tamarind/imli,Veg,Dessert/Sweet Dish,141.53,1.01,Maintain,No,Indian
+Rice kheer (Chawal ki kheer),Veg,Dessert/Sweet Dish,75.03,2.3,Weight Loss,No,International
+Makhana kheer,Veg,Dessert/Sweet Dish,107.85,3.31,Maintain,No,International
+Vermicelli kheer (Semiya/Seviyan ki kheer),Veg,Dessert/Sweet Dish,120.07,3.35,Maintain,No,International
+Semolina kheer (Suji/Rava kheer),Veg,Dessert/Sweet Dish,113.21,3.43,Maintain,No,International
+Paneer kheer,Veg,Dessert/Sweet Dish,105.31,4.53,Maintain,No,Indian
+Cabbage kheer (Pattagobhi ki kheer),Veg,Dessert/Sweet Dish,83.51,2.87,Weight Loss,No,International
+Carrot kheer (Gajar ki kheer),Veg,Dessert/Sweet Dish,85.35,2.81,Weight Loss,No,International
+Cauliflower kheer (Phoolgobhi ki kheer),Veg,Dessert/Sweet Dish,81.95,3.04,Weight Loss,No,International
+Moong dal kheer,Veg,Dessert/Sweet Dish,77.16,2.95,Weight Loss,No,Indian
+Phirni,Veg,Dessert/Sweet Dish,116.12,3.49,Maintain,No,International
+Semolina halwa (Suji ka halwa),Veg,Dessert/Sweet Dish,225.65,2.16,Weight Gain,No,Indian
+Shahi suji halwa,Veg,Dessert/Sweet Dish,382.34,3.48,Weight Gain,No,Indian
+Carrot halwa (Gajar ka halwa),Veg,Dessert/Sweet Dish,172.64,3.11,Maintain,No,Indian
+Egg halwa (Ande ka halwa),Non-Veg,Dessert/Sweet Dish,299.74,7.85,Weight Gain,No,Indian
+Potato halwa (Aloo ka halwa),Veg,Dessert/Sweet Dish,151.66,1.53,Maintain,No,Indian
+Pumpkin halwa (Kaddu ka halwa),Veg,Dessert/Sweet Dish,190.27,1.33,Maintain,No,Indian
+Moong dal halwa,Veg,Dessert/Sweet Dish,349.8,8.35,Weight Gain,No,Indian
+Caramel custard (steamed),Veg,Dessert/Sweet Dish,121.58,4.97,Maintain,No,Western
+Baked custard,Veg,Dessert/Sweet Dish,106.53,5.41,Maintain,No,Western
+Soft Custard (stirred),Veg,Dessert/Sweet Dish,109.18,5.01,Maintain,No,Western
+Chocolate ice cream,Veg,Dessert,177.7,4.47,Maintain,No,International
+Mango ice cream,Veg,Dessert,125.69,3.4,Maintain,No,International
+Fruit Ice cream (Phalon ka Ice cream),Veg,Dessert,171.46,4.37,Maintain,No,International
+Caramel ice cream,Veg,Dessert,173.52,4.31,Maintain,No,International
+Lemon souffle,Veg,Dessert/Sweet Dish,168.51,6.95,Maintain,No,Continental
+Orange souffle,Veg,Dessert/Sweet Dish,168.28,6.8,Maintain,No,Continental
+Vanilla souffle,Veg,Dessert/Sweet Dish,187.85,7.71,Maintain,No,Continental
+Chocolate souffle,Veg,Dessert/Sweet Dish,189.32,7.88,Maintain,No,Continental
+Pineapple souffle ,Veg,Dessert/Sweet Dish,196.14,8.06,Maintain,No,Continental
+Apple mousse,Veg,Dessert/Sweet Dish,106.92,4.21,Maintain,No,International
+Rich chocolate mousse,Veg,Dessert/Sweet Dish,188.26,7.96,Maintain,No,International
+Mango mousse,Veg,Dessert/Sweet Dish,124.98,3.21,Maintain,No,International
+Orange and pineapple cream,Veg,Dessert/Sweet Dish,101.18,1.44,Maintain,No,International
+Charlotte rousse,Veg,Dessert/Sweet Dish,188.29,3.95,Maintain,No,International
+Triffle pudding,Veg,Dessert/Sweet Dish,116.97,2.93,Maintain,No,International
+Snow flakes pudding,Veg,Dessert/Sweet Dish,95.21,4.67,Weight Loss,No,International
+Kulfi,Veg,Dessert/Sweet Dish,98.43,3.21,Weight Loss,No,International
+Steamed orange pudding,Veg,Dessert/Sweet Dish,278.03,2.34,Weight Gain,No,International
+Meringue and rice pudding,Veg,Dessert/Sweet Dish,112.93,4.84,Maintain,No,International
+Cheese pudding,Veg,Dessert/Sweet Dish,285.01,11.29,Weight Gain,No,International
+Chocolate pudding,Veg,Dessert/Sweet Dish,211.96,3.55,Weight Gain,No,International
+Bread and butter pudding ,Veg,Dessert/Sweet Dish,167.94,5.59,Maintain,No,International
+Queen of pudding,Veg,Dessert/Sweet Dish,132.92,5.51,Maintain,No,International
+Pineapple upside down pudding,Veg,Dessert/Sweet Dish,257.73,3.15,Weight Gain,No,International
+Date and nut pie,Veg,Dessert/Sweet Dish,322.42,3.93,Weight Gain,No,Western
+Stewed apple with custard,Veg,Dessert/Sweet Dish,92.87,1.27,Weight Loss,No,Western
+Apple snowballs,Veg,Dessert/Sweet Dish,101.51,0.86,Maintain,No,International
+Hot orange souffle,Veg,Dessert/Sweet Dish,179.97,6.87,Maintain,No,Continental
+Hot chocolate souffle,Veg,Dessert/Sweet Dish,226.09,6.7,Weight Gain,No,Continental
+Hot vanilla souffle,Veg,Dessert/Sweet Dish,192.93,6.87,Maintain,No,Continental
+Plain burfi (Burfi),Veg,Dessert/Sweet Dish,408.32,9.82,Weight Gain,No,International
+Coconut burfi (Nariyal ki burfi),Veg,Dessert/Sweet Dish,467.64,8.81,Weight Gain,No,International
+Bottle gourd burfi (Ghiya/Lauki burfi),Veg,Dessert/Sweet Dish,275.96,5.86,Weight Gain,No,International
+Chocolate burfi,Veg,Dessert/Sweet Dish,339.33,13,Weight Gain,No,International
+Cashewnut burfi (Kaju burfi/Kaju katli),Veg,Dessert/Sweet Dish,421.74,5.48,Weight Gain,No,International
+Gram flour burfi (Besan burfi),Veg,Dessert/Sweet Dish,421.79,11.19,Weight Gain,No,International
+Semolina ladoo with khoya (Suji/Rava aur khoye ke ladoo ),Veg,Dessert/Sweet Dish,428.71,6.71,Weight Gain,No,International
+Semolina ladoo with coconut (Suji/Rava aur nariyal ke ladoo ),Veg,Dessert/Sweet Dish,464.43,5.68,Weight Gain,No,International
+Gram flour ladoo (Besan ladoo),Veg,Dessert/Sweet Dish,476.91,8.93,Weight Gain,No,International
+Sesame ladoo (Til ke ladoo),Veg,Dessert/Sweet Dish,396.96,10.7,Weight Gain,No,International
+Chenna murki,Veg,Dessert/Sweet Dish,252.69,10.46,Weight Gain,No,International
+Milk cake,Veg,Dessert/Sweet Dish,127.41,3.01,Maintain,No,International
+Ghujia/Lavang latika,Veg,Dessert/Sweet Dish,768.98,1.86,Weight Gain,No,International
+Gulab Jamun with khoya,Veg,Dessert/Sweet Dish,586.06,2.03,Weight Gain,No,International
+Mal pua,Veg,Dessert/Sweet Dish,566.68,1.71,Weight Gain,No,International
+Shahi tukre,Veg,Dessert/Sweet Dish,189.81,2.76,Maintain,No,International
+Potato pakora/pakoda (Aloo pakoda),Veg,Snack,677.19,1.9,Weight Gain,No,International
+Onion pakora/pakoda (Pyaaz ke pakode),Veg,Snack,674.61,1.9,Weight Gain,No,International
+Cauliflower pakora/pakoda (Phoolgobhi ke pakode),Veg,Snack,671.63,1.98,Weight Gain,No,International
+Mixed vegetable pakora/pakoda,Veg,Snack,673.81,1.94,Weight Gain,No,International
+Spinach pakora/pakoda (Palak pakoda),Veg,Snack,712.62,1.96,Weight Gain,No,International
+Methi pakora/pakoda (Methi ke pakode),Veg,Snack,713.25,2.06,Weight Gain,No,International
+Egg pakora/pakoda (Ande ke pakode),Non-Veg,Snack,710.51,2.83,Weight Gain,No,International
+Bread pakora/pakoda,Veg,Snack,710.99,2.57,Weight Gain,No,International
+Paneer pakora/pakoda,Veg,Snack,718.12,3.27,Weight Gain,No,Indian
+Potato bonda (Aloo bonda),Veg,Snack,632.84,1.09,Weight Gain,No,International
+Potato samosa (Aloo ka samosa),Veg,Snack,577.39,1.71,Weight Gain,No,International
+Minced meat samosa (Keema ka samosa),Non-Veg,Snack,620.99,4.43,Weight Gain,No,International
+Paneer and pea samosa (Paneer matar ka samosa),Veg,Snack,623.81,4.02,Weight Gain,No,Indian
+Mathri,Veg,Snack,805.12,1.75,Weight Gain,No,International
+Khasta kachori,Veg,Snack,712.73,2.51,Weight Gain,No,International
+Vegetable cutlet,Veg,Snack,665.45,1.25,Weight Gain,No,International
+Flattened rice cutlet (Chirwa cutlet/Chivda cutlet/Poha cutlet),Veg,Snack,701.71,1.76,Weight Gain,No,International
+Peanut cutlet (Mungfali ke cutlet),Veg,Snack,698.77,2.63,Weight Gain,No,International
+Fish cutlet (Machli ka cutlet),Non-Veg,Snack,654.64,2.77,Weight Gain,No,International
+Paneer potato cutlet (Paneer aloo cutlet),Veg,Snack,672.94,2.47,Weight Gain,No,Indian
+Spinach chickpeas cutlet (Palak channa dal cutlet),Veg,Snack,688.03,1.44,Weight Gain,No,Indian
+Cheese toast,Veg,Snack,785.37,1.98,Weight Gain,No,International
+Vegetable burger,Veg,Fast Food (Sandwich),519.93,3.26,Weight Gain,Yes,International
+Cheese pizza,Veg,Fast Food,249.5,5.79,Weight Gain,Yes,International
+Vegetable seekh kebab,Veg,Main Course,690.73,1.57,Weight Gain,No,International
+Masala vada,Veg,Snack,826.02,1.69,Weight Gain,No,International
+Peanut sago vada (Sabudana mungfali vada),Veg,Snack,749.89,1.01,Weight Gain,No,International
+Vegeterian scotch egg,Non-Veg,Protein-rich,681.67,2.16,Weight Gain,No,International
+Paneer shaslik/tikka,Veg,Snack,93.85,5.11,Weight Loss,No,Indian
+Peanut brittle (Moongfali ki chikki),Veg,Snack,320.46,6.94,Weight Gain,No,Indian
+Spring roll,Veg,Fast Food,623.87,1.81,Weight Gain,Yes,International
+Dry mango chutney (Sookhe aam ki chutney),Veg,Condiment,298.13,2.43,Weight Gain,No,Indian
+Peanut chutney (Mungfali ki chutney),Veg,Condiment,258.37,11.8,Weight Gain,No,Indian
+Coconut chutney (Nariyal ki chutney),Veg,Condiment,265.92,3.59,Weight Gain,No,Indian
+Mint and coriander chutney (Pudinay aur dhaniye ki chutney),Veg,Condiment,102.6,2.81,Maintain,No,Indian
+Custard tart,Veg,Dessert,225.6,3.72,Weight Gain,No,Western
+Lemon tart,Veg,Dessert,303.35,6.12,Weight Gain,No,Western
+Jam tart,Veg,Dessert,360.72,4.42,Weight Gain,No,Western
+Orange cream tart,Veg,Dessert,197.16,2.58,Maintain,No,Western
+Pineapple tart,Veg,Dessert,195.4,2.29,Maintain,No,Western
+Cheese and mushroom tart,Veg,Dessert,246.1,5.51,Weight Gain,No,Western
+Cottage cheese pie,Veg,Dessert,238.98,7.45,Weight Gain,No,Western
+Minced meat pie,Non-Veg,Dessert,221.55,7.38,Weight Gain,No,Western
+Apple cinnamon pie,Veg,Dessert,258.73,3.35,Weight Gain,No,Western
+Lemon meringue pie,Veg,Dessert,224.43,3.88,Weight Gain,No,Western
+Chocolate meringue pie,Veg,Dessert,214.76,4.98,Weight Gain,No,Western
+Cream puffs,Veg,Dessert,221.33,4.7,Weight Gain,No,International
+Chocolate eclairs,Veg,Dessert,239.42,4.24,Weight Gain,No,International
+Cheese balls,Veg,Snack,681.28,2.21,Weight Gain,No,International
+Minced meat patties,Non-Veg,Snack,265.72,6.88,Weight Gain,No,International
+Cheese patties,Veg,Snack,324.01,7.38,Weight Gain,No,International
+Hot cheese souffle,Veg,Dessert/Sweet Dish,177.1,9.18,Maintain,No,Continental
+Hot potato souffle,Veg,Dessert/Sweet Dish,125.64,5.51,Maintain,No,Continental
+Hot fish souffle,Non-Veg,Dessert/Sweet Dish,142.92,11.23,Maintain,No,Continental
+Hot spinach souffle,Veg,Dessert/Sweet Dish,104.25,5.43,Maintain,No,Continental
+Plain cream cake,Veg,Dessert,353.94,6.18,Weight Gain,No,International
+Apple cake (Seb ka cake),Veg,Dessert,290.08,4.94,Weight Gain,No,International
+Marble cake,Veg,Dessert,354.11,6.3,Weight Gain,No,International
+Chocolate cake,Veg,Dessert,335.61,6.01,Weight Gain,No,International
+Orange cake,Veg,Dessert,357.61,6.1,Weight Gain,No,International
+Fruit Loaf ,Veg,Snack(Bakery),324.19,5.36,Weight Gain,No,International
+Banana cake (Kele ka cake),Veg,Dessert,389.51,5.77,Weight Gain,No,International
+Chocolate chiffon cake,Veg,Dessert,311.71,5.76,Weight Gain,No,International
+Christmas cake,Veg,Dessert,372.95,5.49,Weight Gain,No,International
+Strawberry and vanilla cake with butter icing,Veg,Dessert,370.54,3.89,Weight Gain,No,International
+Eggless cake,Non-Veg,Dessert,318.08,8.12,Weight Gain,No,International
+Swiss roll,Veg,Dessert,251.87,7.3,Weight Gain,Yes,International
+Pineapple pastry ,Veg,Dessert,208.21,6.06,Weight Gain,No,International
+Black forest pastry,Veg,Dessert,233.55,6.09,Weight Gain,No,International
+Coconut finger,Veg,Dessert,274.86,7.09,Weight Gain,No,International
+Pineapple cake ,Veg,Dessert,195.57,5.01,Maintain,No,International
+Chocolate walnut cookies (Chocolate aur akhrot ke cookies),Veg,Snack(Bakery),424.8,6.56,Weight Gain,No,Western
+Chocolate chip cookies,Veg,Snack(Bakery),425.29,5.79,Weight Gain,No,Western
+Sweet plain biscuit,Veg,Snack(Bakery),380.76,5.86,Weight Gain,No,Western
+Chocolate biscuit,Veg,Snack(Bakery),379.76,5.88,Weight Gain,No,Western
+Coconut biscuit (Nariyal ke biscuit),Veg,Snack(Bakery),434.98,5.78,Weight Gain,No,Western
+Sweet and salty biscuit (Meethay aur namkeen biscuit),Veg,Snack(Bakery),407.96,6.15,Weight Gain,No,Western
+Peanut biscuit,Veg,Snack(Bakery),401.05,8.45,Weight Gain,No,Western
+Pin wheel biscuit,Veg,Snack(Bakery),404.6,5.4,Weight Gain,No,Western
+Saffron biscuit (Kesar biscuit),Veg,Snack(Bakery),458.61,6.05,Weight Gain,No,Western
+Masala biscuit,Veg,Snack(Bakery),393.64,6.06,Weight Gain,No,Western
+Ice box cookies,Veg,Snack(Bakery),374.24,5.7,Weight Gain,No,Western
+Ginger bread man,Veg,Snack(Bakery),365,6.61,Weight Gain,No,International
+Danish cookies,Veg,Snack(Bakery),475.33,5.33,Weight Gain,No,Western
+Short bread cookies,Veg,Snack(Bakery),443.09,6.03,Weight Gain,No,Western
+Coffee biscuit,Veg,Beverage,416.57,6.9,Weight Gain,No,Western
+Melting moments,Veg,Snack(Bakery),437.91,5.71,Weight Gain,No,International
+Ginger biscuit (Adarak ke biscuit),Veg,Snack(Bakery),417.91,5.98,Weight Gain,No,Western
+Soyabean muthias,Veg,Snack(Bakery),839.33,2.46,Weight Gain,No,International
+Soyabean tikki,Veg,Snack(Bakery),698.17,3.53,Weight Gain,No,International
+Soyabean namak paras,Veg,Snack(Bakery),838.46,2.65,Weight Gain,No,International
+Peanut burfi (Moongfali ki burfi),Veg,Snack(Bakery),550.99,9.31,Weight Gain,No,Indian
+Spinach peanut namak paras (Palak moongfali namak paras),Veg,Snack(Bakery),740.16,1.65,Weight Gain,No,Indian
+Gram flour and semolina chilla/cheela/savory pancake (Besan suji chilla/cheela),Veg,Breakfast,758.89,2.08,Weight Gain,No,Indian
+Rice moong dal cheela (Chawal aur moong dal ka cheela),Veg,Breakfast,798.26,2.74,Weight Gain,No,Indian
+Split bengal gram sweet rice (Channa dal sweet rice),Veg,Dessert/Sweet Dish,190.21,4.15,Maintain,No,Indian
+Sweet poori (Meethi poori),Veg,Dessert/Sweet Dish,782.75,2.12,Weight Gain,No,International
+Wheat flour and moong dal burfi (Atta aur moong dal ki burfi),Veg,Dessert/Sweet Dish,441.08,9.84,Weight Gain,No,Indian
+Spinach burfi (Palak burfi),Veg,Dessert/Sweet Dish,121.17,2.71,Maintain,No,International
+Sweet split chickpea roti (Sweet channa dal roti/Puranpoli),Veg,Dessert/Sweet Dish,366.59,9.51,Weight Gain,No,Indian
+Sprouted moong daliya ,Veg,Breakfast,111.56,2.81,Maintain,No,Indian
+Sprouted moong poha ,Veg,Breakfast,192.6,5.59,Maintain,No,Indian
+Pearl millet ladoo (Bajra ladoo),Veg,Dessert/Sweet Dish,319.66,9.61,Weight Gain,No,International
+Paushtik ladoo,Veg,Dessert/Sweet Dish,485.87,7.65,Weight Gain,No,International
+Paushtik roti,Veg,Dessert/Sweet Dish,149.26,7.17,Maintain,No,Indian
+Semolina carrot vada (Suji gajar vada),Veg,Dessert/Sweet Dish,699.53,1.56,Weight Gain,No,International
+Dhokla,Veg,Dessert/Sweet Dish,216.49,13.45,Weight Gain,No,International
+Kashmiri tea (Kehwa),Veg,Beverage,24.9,0.17,Weight Loss,No,International
+Steeped hot coffee,Veg,Beverage,15.91,0.39,Weight Loss,No,International
+Hot chocolate,Veg,Bevarage,90.01,3.43,Weight Loss,No,International
+Cold coffee (with cream),Veg,Beverage,82.76,1.93,Weight Loss,No,International
+Banana milkshake with ice cream (Kele ka milkshake ice cream ke saath),Veg,Beverage,76.45,2.01,Weight Loss,No,International
+Flavoured milkshake,Veg,Beverage,66.78,2.06,Weight Loss,No,International
+Jal jeera,Veg,Beverage,30.24,0.44,Weight Loss,No,International
+Gingo,Veg,Beverage,48.02,0.14,Weight Loss,No,International
+Mintade,Veg,Beverage,40.32,0.03,Weight Loss,No,International
+Canjee,Veg,Breakfast,6.61,0.24,Weight Loss,No,International
+Cauliflower canjee (Phoolgobhi ki canjee),Veg,Breakfast,6.9,0.39,Weight Loss,No,International
+Potato canjee (Aloo canjee),Veg,Breakfast,16.26,0.44,Weight Loss,No,International
+Vermicelli porridge (Semiya/Seviyan porridge),Veg,Breakfast,78.4,2.5,Weight Loss,No,International
+Semolina upma (Suji/Rava upma),Veg,Breakfast,147.89,3.3,Maintain,No,International
+Vermicelli upma (Semiya/Seviyan upma),Veg,Breakfast,149.11,3.11,Maintain,No,International
+Rice upma,Veg,Breakfast,151.27,2.63,Maintain,No,International
+Bread upma,Veg,Breakfast,129.51,2.8,Maintain,No,International
+Vegetable upma,Veg,Breakfast,146.47,4.73,Maintain,No,International
+Poha,Veg,Breakfast,294.53,6.09,Weight Gain,No,International
+Vegetable poha,Veg,Breakfast,180.52,4.89,Maintain,No,International
+Moong dal stuffed cheela/chilla (Moong dal ka cheela/chilla),Veg,Breakfast,154.89,6.97,Maintain,No,Indian
+Paneer stuffed cheela/chilla,Veg,Breakfast,205.19,11.44,Weight Gain,No,Indian
+Indian style egg bhujia (Anda bhujia (Indian style)),Non-Veg,Breakfast,102.83,6.1,Maintain,No,International
+French omelette/omlet,Veg,Breakfast,211.04,10.03,Weight Gain,No,International
+Puffy omelette/omlet,Veg,Breakfast,188.15,8.82,Maintain,No,International
+Orange omelette/omlet,Veg,Breakfast,194.66,8.93,Maintain,No,International
+Cheese and mushroom omelette/omlet,Veg,Breakfast,205.63,9.69,Weight Gain,No,International
+Spanish omelette/omlet,Veg,Breakfast,157.45,8.25,Maintain,No,International
+Mixed stock,Veg,Stock,25.19,2.06,Weight Loss,No,International
+Meat stock,Non-Veg,Stock,24.48,2.1,Weight Loss,No,International
+White stock,Veg,Stock,6.99,0.07,Weight Loss,No,International
+Meat consomme (with mutton),Non-Veg,Protein-rich Soup,29.76,14.86,Weight Loss,No,Continental
+Consomme au julienne,Veg,Soup (Light Meal),27.76,12.49,Weight Loss,No,Continental
+Consomme au vermicelli,Veg,Soup (Light Meal),29.94,15.23,Muscle Gain,No,Continental
+Green pea soup (Matar ka soup),Veg,Soup (Light Meal),39.81,11.06,Weight Loss,No,International
+Spinach soup (Palak ka soup),Veg,Soup (Light Meal),32.59,10.54,Weight Loss,No,International
+Mixed vegetable soup,Veg,Soup (Light Meal),35.71,8.22,Weight Loss,No,International
+Cheese soup,Veg,Soup (Light Meal),41.13,12.39,Weight Loss,No,International
+Mulligatawny soup,Veg,Soup (Light Meal),54.42,11.26,Weight Loss,No,International
+Cream of carrot soup,Veg,Soup (Light Meal),59.77,8.27,Weight Loss,No,International
+Cream of broccoli soup,Veg,Soup (Light Meal),56.14,8.97,Weight Loss,No,International
+Cream of potato soup,Veg,Soup (Light Meal),60.2,8.1,Weight Loss,No,International
+Almond soup (Badam ka soup),Veg,Soup (Light Meal),78.65,10.13,Weight Loss,No,International
+Cold cucumber cream soup ,Veg,Soup (Light Meal),11.88,0.34,Weight Loss,No,International
+Cold tomato soup,Veg,Soup (Light Meal),16.9,0.11,Weight Loss,No,International
+Chicken stew,Non-Veg,Protein-rich,127.55,7.19,Maintain,No,International
+Veg paneer stew,Veg,Main Course,145.55,6.98,Maintain,No,Indian
+Onion-green chilli parantha/paratha (Pyaaz aur hari mirch ka parantha/paratha),Veg,Bread(Meal),191.27,4.37,Maintain,No,Indian
+Methi parantha/paratha,Veg,Bread(Meal),148.36,4.27,Maintain,No,Indian
+Bathua poori,Veg,Bread(Meal),598.79,2.35,Weight Gain,No,International
+Gram flour poori (Besan poori),Veg,Bread(Meal),697.66,2.59,Weight Gain,No,International
+Beetroot poori (Chukandar ki poori),Veg,Bread(Meal),527.66,1.91,Weight Gain,No,International
+Peas poori (Matar ki poori),Veg,Bread(Meal),592.83,3.04,Weight Gain,No,International
+Peas kachori (Matar kachori),Veg,Bread(Meal),584.68,3.21,Weight Gain,No,International
+Pizza,Veg,Fast Food,146.77,6.85,Maintain,Yes,International
+Bacon and mushroom pancake,Veg,Dessert,157.67,6.82,Maintain,No,Western
+Cheese and tomato pancake,Veg,Dessert,147.39,5.15,Maintain,No,Western
+Minced meat pancake (with chicken),Non-Veg,Dessert,116.04,12.01,Maintain,No,Western
+Eggplant/Brinjal rice (Vangi bhat),Non-Veg,Protein-rich,184.8,5.28,Maintain,No,International
+Kashmiri 'tahar',Veg,Main Course,98.21,1.95,Weight Loss,No,Indian
+Cumin pulao (Jeera/Zeera pulao),Veg,Cereal-based(Meal),135.24,2.47,Maintain,No,Indian
+Peas pulao (Matar pulao),Veg,Cereal-based(Meal),108.87,3.89,Maintain,No,Indian
+Split bengal gram dal and vegetable pulao (Channa dal and vegetable pulao),Veg,Cereal-based(Meal),116.53,3.6,Maintain,No,Indian
+Black channa pulao/ Bengal gram pulao (Kale chane ka pulao),Veg,Cereal-based(Meal),125.51,3.44,Maintain,No,Indian
+Mutton pulao,Non-Veg,Cereal-based(Meal),130.77,6.52,Maintain,No,Indian
+Chicken pulao,Non-Veg,Protein-rich,108.24,6.07,Maintain,No,Indian
+Mexican rice,Veg,Grain-based (Meal),120.57,4.62,Maintain,No,International
+Plain khitchdi (Plain khichri/khichdi),Veg,Cereal-based(Meal),57.03,1.72,Weight Loss,No,International
+Instant idli (with semolina),Veg,Breakfast,247.29,9.16,Weight Gain,No,Indian
+Plain dosa,Veg,Breakfast,380.91,10.34,Weight Gain,No,Indian
+Masala dosa mixed vegetable fillings,Veg,Breakfast,144.53,4.84,Maintain,No,Indian
+Masala dosa paneer fillings,Veg,Breakfast,243.12,10.31,Weight Gain,No,Indian
+Uttapam,Veg,Breakfast,255.95,6.18,Weight Gain,No,International
+Appam,Veg,Breakfast,267.7,3.12,Weight Gain,No,International
+Beans and macaroni,Veg,Main Course(Pasta),136.08,4.58,Maintain,No,Continental
+Spaghetti bolognese,Veg,Main Course(Pasta),97.43,9.35,Weight Loss,No,Continental
+Meat and macaroni casserole,Non-Veg,Protein-rich,161.55,9.15,Maintain,No,Continental
+Spaghetti with meat balls and tomato sauce,Non-Veg,Protein-rich,158.13,5.61,Maintain,No,Continental
+Spaghetti with paneer balls and tomato sauce,Veg,Main Course(Pasta),158.54,3.95,Maintain,No,Indian
+Lasagne with meat sauce,Non-Veg,Protein-rich,63.38,2.9,Weight Loss,No,International
+Lasagne with vegetables,Veg,Main Course,49.23,1.71,Weight Loss,No,International
+Home made egg noodles,Non-Veg,Protein-rich,240.84,6.55,Weight Gain,Yes,International
+Sour lentils (Khatti dal),Veg,Cereal-based(Meal),34.79,2.22,Weight Loss,No,Indian
+Urad special dehusked,Veg,Cereal-based(Meal),69.43,3.14,Weight Loss,No,International
+Arhar with spinach (Arhar dal aur palak),Veg,Cereal-based(Meal),52.84,2.05,Weight Loss,No,Indian
+Moong dal with vadi,Veg,Cereal-based(Meal),24.08,0.4,Weight Loss,No,Indian
+Rasam with tamarind (Puli rasam/ Chintapandu rasam/ Charu/Saaru),Veg,Soup (Light Meal),26.74,1.13,Weight Loss,No,Indian
+Rasam with lemon (Nimmakaya rasam/Nimmakaya charu/Elumichai rasam/Nimbe hannina saaru),Veg,Soup (Light Meal),24.41,1.11,Weight Loss,No,Indian
+Green gram whole with baghar (Sabut moong dal with tadka),Veg,Soup (Light Meal),63.43,3.23,Weight Loss,No,Indian
+Urad sabut special,Veg,Other,79.39,2.33,Weight Loss,No,International
+Kabuli channa curry,Veg,Other,68.57,2.92,Weight Loss,No,International
+Besan gatte curry,Veg,Other,189.38,7.75,Maintain,No,International
+Dry masala chops,Veg,Other,135.07,9.08,Maintain,No,International
+Mutton korma,Non-Veg,Main Course,115.64,7.09,Maintain,No,International
+Shahi keema kofta curry,Veg,Main Course,418.13,4.14,Weight Gain,No,International
+Minced meat ball curry,Non-Veg,Protein-rich,109.79,6.82,Maintain,No,International
+Boti kebab,Veg,Main Course,132.86,9.22,Maintain,No,International
+Mutton seekh kebab,Non-Veg,Main Course,133.94,11.25,Maintain,No,International
+Indian lamb and egg curry (Nargisi kofta),Non-Veg,Protein-rich,335.75,3.84,Weight Gain,No,International
+Soya chunks sweet and sour (Nutrinugget sweet and sour),Veg,Dessert,500.94,2.85,Weight Gain,No,International
+Soya chunks korma (Nutrinugget korma),Veg,Main Course,131.43,3.86,Maintain,No,International
+Mushroom matar,Veg,Main Course,70.77,2.79,Weight Loss,No,International
+Soya chunks and peas (Nutrinugget matar),Veg,Main Course,82.62,3.03,Weight Loss,No,International
+Vegetable yakhni,Veg,Main Course,406.06,1.18,Weight Gain,No,International
+Spinach mushroom (Palak mushroom),Veg,Main Course,47.63,1.94,Weight Loss,No,International
+Vegetarian nargisi kofta curry,Veg,Main Course,332.15,2.29,Weight Gain,No,International
+Roast chicken,Non-Veg,Protein-rich,199.9,20.49,Muscle Gain,No,International
+Shahi chicken masala,Non-Veg,Protein-rich,163.7,9.82,Maintain,No,International
+Tomato chicken,Non-Veg,Protein-rich,111.68,10.57,Maintain,No,International
+Creamy chicken,Non-Veg,Protein-rich,152.87,13.52,Maintain,No,International
+Broccoli chicken ala king,Non-Veg,Protein-rich,119.56,7.97,Maintain,No,International
+Ginger chicken,Non-Veg,Protein-rich,129.17,8.24,Maintain,No,International
+Chicken sweet and sour,Non-Veg,Dessert,445.09,6.92,Weight Gain,No,International
+Chicken korma,Non-Veg,Protein-rich,147.96,9.83,Maintain,No,International
+Bengal fish curry (Bengali machli curry),Non-Veg,Protein-rich,109.43,7.26,Maintain,No,International
+Fish finger,Non-Veg,Protein-rich,542.9,5.66,Weight Gain,No,International
+Fish in coconut milk (Nariyal ke doodh ke saath machli),Non-Veg,Protein-rich,86.21,8.66,Weight Loss,No,International
+Prawn curry (with coconut) (Jhinga curry),Non-Veg,Main Course,109.55,8.54,Maintain,No,International
+Baked stuffed fish,Non-Veg,Protein-rich,121.96,16.14,Muscle Gain,No,International
+Fish pie,Non-Veg,Protein-rich,120.9,9.25,Maintain,No,Western
+Crispy baked fish,Non-Veg,Protein-rich,138.4,10.95,Maintain,No,International
+Fish souffle,Non-Veg,Protein-rich,139.71,10.51,Maintain,No,Continental
+Potato curry (Aloo ki sabzi),Veg,Main Course,89.56,1.52,Weight Loss,No,International
+Egg curry (Anda curry),Non-Veg,Protein-rich,117.52,5.38,Maintain,No,International
+Vegetable curry with coconut ,Veg,Main Course,83.07,2.77,Weight Loss,No,International
+Curd with potatoes (Dahi aloo),Veg,Main Course,59.9,1.56,Weight Loss,No,International
+Potato kofta curry (Aloo kofta curry),Veg,Main Course,455.4,0.56,Weight Gain,No,International
+Yam kofta curry (Zimikand/Suran kofta curry),Veg,Main Course,322.88,0.71,Weight Gain,No,International
+Jackfruit kofta curry (Kathal ka kofta curry),Veg,Main Course,321.08,0.8,Weight Gain,No,International
+Spinach and potato (Palak aloo),Veg,Main Course,57.17,1.63,Weight Loss,No,International
+Mooli bhujia,Veg,Main Course,91.2,1.69,Weight Loss,No,International
+Bathua bhujia,Veg,Main Course,90.9,2.26,Weight Loss,No,International
+Cabbage rolls (dry) ((Pattagobhi rolls) (dry)),Veg,Main Course,142.48,8.21,Maintain,Yes,International
+Cabbage rolls (curry) ((Pattagobhi rolls)(curry)),Veg,Main Course,124.63,5.76,Maintain,Yes,International
+Dry arbi (Sookhi arbi),Veg,Main Course,134.95,2.12,Maintain,No,International
+Masala arbi,Veg,Main Course,185.38,3.01,Maintain,No,International
+Peas brinjal bhartha (Matar baingan bhartha),Veg,Main Course,84.55,2.05,Weight Loss,No,International
+Okra/Lady's fingers fry (Bhindi sabzi/sabji/subji),Veg,Main Course,110.81,1.83,Maintain,No,International
+Crispy okra/Crispy lady's fingers (Karare bhindi),Veg,Main Course,657.76,1.91,Weight Gain,No,International
+Beans foogath,Veg,Main Course,105.06,2.03,Maintain,No,International
+Stuffed bittergourd (wet) (Bharwa karele),Veg,Main Course,162.36,1.36,Maintain,No,International
+Jackfruit/Kathal (dry),Veg,Main Course,488.97,0.93,Weight Gain,No,International
+Yam fried (Zimikand/Suran fried),Veg,Main Course,491.76,0.79,Weight Gain,No,International
+"Cauliflower, pea and potato bhujia (Phoolgobhi, matar aur aloo bhujia)",Veg,Main Course,95.67,2.75,Weight Loss,No,International
+Vegetable jalfrezi,Veg,Main Course,68.48,1.4,Weight Loss,No,International
+Vegetables stir fry ,Veg,Main Course,30.78,1.04,Weight Loss,No,International
+Broccoli delight,Veg,Main Course,40.7,2.49,Weight Loss,No,International
+Dhansak (vegetarian),Veg,Main Course,82.8,3.32,Weight Loss,No,International
+Cauliflower basket,Veg,Main Course,90.95,5.21,Weight Loss,No,International
+Stuffed bottle gourd (Stuffed ghiya/lauki),Veg,Main Course,93.19,5.84,Weight Loss,No,International
+Ducheese potato,Veg,Main Course,140.54,3.6,Maintain,No,International
+Roast potatoes ,Veg,Main Course,87.32,1.53,Weight Loss,No,International
+Stuffed baked potatoes ,Veg,Main Course,100.2,3.82,Maintain,No,International
+Potato nests,Veg,Main Course,111.62,5.71,Maintain,No,International
+Parsley potato,Veg,Main Course,119.51,1.49,Maintain,No,International
+Creamed spinach and mushroom,Veg,Main Course,419.62,2.28,Weight Gain,No,International
+Fricassee of Mushroom,Veg,Main Course,106.66,3.65,Maintain,No,International
+Cauliflower au gratin,Veg,Main Course,145.9,4.45,Maintain,No,International
+Vegetable and cheese pie,Veg,Main Course,126.88,4.03,Maintain,No,Western
+Spinach souffle ,Veg,Dessert/Sweet Dish,150.18,7.36,Maintain,No,Continental
+Beetroot and egg salad (Chukandar aur ande ka salad),Non-Veg,Protein-rich,84.92,3.36,Weight Loss,No,International
+Sour cream potato salad,Veg,Salad,121.9,2.89,Maintain,No,International
+Tossed green salad,Veg,Salad,49.88,1.33,Weight Loss,No,International
+Spring basket salad,Veg,Salad,160.46,3.36,Maintain,No,International
+Cucumber and yogurt salad (Kheere aur dahi ka salad),Veg,Appetizer(Salad),36.13,2.09,Weight Loss,No,International
+Chicken and tomato towers,Non-Veg,Protein-rich,100.55,6.9,Maintain,No,International
+Jellied sunshine fruit salad,Veg,Appetizer(Salad),48.86,5.85,Weight Loss,No,International
+Tomato aspic,Veg,Appetizer,50.37,6.87,Weight Loss,No,Continental
+Frozen frosty fruit salad (Phalon ka salaad),Veg,Appetizer(Salad),103.51,1.68,Maintain,No,International
+French dressing,Veg,Appetizer,733.77,0.32,Weight Gain,No,International
+Mayonnaise without eggs,Non-Veg,Protein-rich,329.05,2.13,Weight Gain,No,International
+Curd dressing ,Veg,Appetizer,78.8,5.59,Weight Loss,No,International
+Carrot raita (Gajar ka raita),Veg,Appetizer,64.78,4.14,Weight Loss,No,International
+Pumpkin raita (Kaddu ka raita),Veg,Appetizer,55.6,3.74,Weight Loss,No,International
+Mint and peanut raita (Pudinay aur moongfali ka raita),Veg,Appetizer,112.05,7.05,Maintain,No,Indian
+Spinach raita (Palak ka raita),Veg,Appetizer,52.75,3.95,Weight Loss,No,International
+Bathua raita,Veg,Appetizer,54.4,4.13,Weight Loss,No,International
+Pineapple raita (Ananas ka raita),Veg,Appetizer,67.74,3.9,Weight Loss,No,International
+Banana raita (Kele ka raita),Veg,Appetizer,89.03,4.13,Weight Loss,No,International
+Mango raita (Aam ka raita),Veg,Appetizer,67.37,3.9,Weight Loss,No,International
+Guava raita (Amarood ka raita),Veg,Appetizer,64.36,4.19,Weight Loss,No,International
+Grapes raita (Angoor ka raita),Veg,Appetizer,72.59,3.98,Weight Loss,No,International
+Bottle gourd kheer (Ghiya/Lauki kheer),Veg,Appetizer,84.07,2.7,Weight Loss,No,International
+Pumpkin kheer (Kaddu ki kheer),Veg,Appetizer,86.35,2.76,Weight Loss,No,International
+Apple kheer (Seb ki kheer),Veg,Appetizer,81.3,2.14,Weight Loss,No,International
+Caramel custard (baked),Veg,Appetizer,122.7,5.11,Maintain,No,Western
+Vanilla ice cream without egg,Non-Veg,Dessert,228.67,2.69,Weight Gain,No,International
+Vanilla ice cream with egg,Non-Veg,Dessert,214.85,4.16,Weight Gain,No,International
+Strawberry ice cream,Veg,Dessert,215.61,4.15,Weight Gain,No,International
+Chocochip ice cream,Veg,Dessert,241.45,4.23,Weight Gain,No,International
+Choconut ice cream,Veg,Dessert,273.96,5.04,Weight Gain,No,International
+Pear chocholate sunday,Veg,Appetizer,183.49,2.08,Maintain,No,International
+Chocolate sauce,Veg,Condiment,263.2,1.91,Weight Gain,No,International
+Coffee ice cream,Veg,Beverage,150.62,3.15,Maintain,No,International
+Coffee pear alaska,Veg,Beverage,203.99,2.88,Weight Gain,No,International
+Crunchy butterscotch,Veg,Dessert,277.32,3.11,Weight Gain,No,International
+Peach melba ice cream,Veg,Dessert,200.85,2.06,Weight Gain,No,International
+Vanilla ice cream with apples in hot cherry sauce,Veg,Dessert,196.32,1.73,Maintain,No,International
+Grape and orange whip,Veg,Dessert,57.39,1.41,Weight Loss,No,International
+Honey banana cream,Veg,Dessert,125.49,2.78,Maintain,No,International
+Raspberry bavarian cream,Veg,Dessert,150.1,3.34,Maintain,No,International
+Fruit delight,Veg,Dessert,107.09,2.09,Maintain,No,International
+Creamy chocolate mousse,Veg,Dessert,230.52,6.85,Weight Gain,No,International
+Cold lemon souffle,Veg,Dessert,169.87,5.89,Maintain,No,Continental
+Cold orange souffle,Veg,Dessert,173.19,5.94,Maintain,No,Continental
+Cold pineapple souffle,Veg,Dessert,181.22,6.23,Maintain,No,Continental
+Cold vanilla souffle,Veg,Dessert,179.54,6.22,Maintain,No,Continental
+Cold chocolate souffle,Veg,Dessert,187.53,6.37,Maintain,No,Continental
+Stewed fruit (with pear),Veg,Dessert,74.32,0.25,Weight Loss,No,International
+Apricot fool,Veg,Dessert,240.79,1.54,Weight Gain,No,International
+Pavlova,Veg,Fast Food (Sandwich),200.6,1.84,Weight Gain,No,International
+Apple crumb pudding,Veg,Dessert,220.85,1.54,Weight Gain,No,International
+Steamed cake with chocolate sauce,Veg,Beverage,301.91,4.49,Weight Gain,No,International
+Hot lemon souffle,Veg,Dessert,155.25,5.29,Maintain,No,Continental
+Gulab jamun with milk powder,Veg,Dessert/Sweet Dish,471.15,0.85,Weight Gain,No,International
+Chum chum,Veg,Dessert/Sweet Dish,130.05,1.52,Maintain,No,International
+Dil bahar,Veg,Dessert/Sweet Dish,130.05,1.52,Maintain,No,International
+Rasbhari,Veg,Dessert/Sweet Dish,130.05,1.52,Maintain,No,International
+Rajbogh,Veg,Dessert/Sweet Dish,133.7,1.71,Maintain,No,International
+Rasgulla,Veg,Dessert/Sweet Dish,118.64,1.38,Maintain,No,International
+Rasmalai,Veg,Dessert/Sweet Dish,135.55,1.61,Maintain,No,International
+Khoa coconut burfi,Veg,Dessert/Sweet Dish,411.45,9.98,Weight Gain,No,International
+Danedar burfi,Veg,Dessert/Sweet Dish,102.68,3.24,Maintain,No,International
+Semolina burfi (Suji/Rava burfi),Veg,Dessert/Sweet Dish,348.67,3.47,Weight Gain,No,International
+Pumpkin coconut burfi (Kaddu aur nariyal ki burfi),Veg,Dessert/Sweet Dish,186.18,1.75,Maintain,No,International
+Khoa ladoo,Veg,Dessert/Sweet Dish,396.02,12.21,Weight Gain,No,International
+Wheat and gram flour ladoo (Atta besan ladoo),Veg,Dessert/Sweet Dish,501.7,9.38,Weight Gain,No,International
+Semolina ladoo with nuts (Suji/Rava ladoo with nuts),Veg,Dessert/Sweet Dish,441.84,5.44,Weight Gain,No,International
+Sesame chickpeas brittle (Til aur channe ki chikki),Veg,Dessert/Sweet Dish,282.74,8.5,Weight Gain,No,International
+Murmura chikki,Veg,Dessert/Sweet Dish,253.82,2.12,Weight Gain,No,International
+Masala onion pakora/pakoda (Pyaaz ke pakode),Veg,Snack,551.64,2.05,Weight Gain,No,International
+Masala green chilli pakora/pakoda (Hari mirch kay pakode),Veg,Snack,668.76,2.22,Weight Gain,No,International
+Chicken pakora/pakoda,Non-Veg,Protein-rich,590.09,6.03,Weight Gain,No,International
+Fish pakora/pakoda,Non-Veg,Protein-rich,577.03,5.97,Weight Gain,No,International
+Paneer cutlet,Veg,Snack,672.2,4.59,Weight Gain,No,Indian
+Sago cutlet/vadas (Sabudana cutlet/vadas),Veg,Snack,558.76,0.56,Weight Gain,No,International
+Poshtik cutlet,Veg,Snack,496.45,2,Weight Gain,No,International
+Egg cutlet (Anda cutlet),Non-Veg,Protein-rich,575.02,2.45,Weight Gain,No,International
+Minced meat cutlet,Non-Veg,Protein-rich,531.86,5.1,Weight Gain,No,International
+Vegetable samosa,Veg,Snack,443.11,2.21,Weight Gain,No,International
+Plain urad dal vada (Uzunne vada/Minapa garelu/Ulundu vadai/Medu vada),Veg,Snack,745.5,4.39,Weight Gain,No,Indian
+Masala urad dal vada,Veg,Snack,703.78,4.32,Weight Gain,No,Indian
+Khaman (dhokla),Veg,Snack,54.73,1.92,Weight Loss,No,International
+Instant dhokla,Veg,Snack,207.11,7.66,Weight Gain,No,International
+Tomato ginger chutney (Tamatar adarak ki chutney),Veg,Condiment,44.66,1.05,Weight Loss,No,Indian
+Mint tomato chutney (Pudinay aur tamatar ki chutney),Veg,Condiment,43.65,1.53,Weight Loss,No,Indian
+Coriander chutney (Hare dhaniye ki chutney),Veg,Condiment,42.86,1.38,Weight Loss,No,Indian
+Gooseberry chutney (Amla chutney),Veg,Condiment,43.02,1.44,Weight Loss,No,Indian
+Walnut chutney (Akhrot ki chutney),Veg,Condiment,370.43,9.44,Weight Gain,No,Indian
+Saunth/Sonth chutney with ginger,Veg,Condiment,84.22,0.28,Weight Loss,No,Indian
+Gun powder chutney,Veg,Condiment,312.34,21.55,Muscle Gain,No,Indian
+Dessicated coconut chutney (Sookhe kase nariyal ki chutney) ,Veg,Condiment,346.36,12.88,Weight Gain,No,Indian
+Curd mint dip ,Veg,Condiment,76.13,4.82,Weight Loss,No,International
+Curd vegetable dip,Veg,Condiment,56.21,3.88,Weight Loss,No,International
+Mayonnaise vegetable dip,Veg,Condiment,241.27,3.01,Weight Gain,No,International
+Tomato and cucumber sandwich (Tamatar aur kheere ka sandwich),Veg,Fast Food (Sandwich),150.68,4.03,Maintain,Yes,International
+Tomato sandwich (grilled),Veg,Fast Food (Sandwich),189.92,6.26,Maintain,Yes,International
+French sandwich (toasted),Veg,Fast Food (Sandwich),186.75,6.82,Maintain,Yes,International
+Peanut butter cucumber sandwich,Veg,Fast Food (Sandwich),243.33,9.04,Weight Gain,Yes,International
+Mint and peanut sandwich,Veg,Fast Food (Sandwich),273.59,7.18,Weight Gain,Yes,International
+Spicy chutney sandwich,Veg,Fast Food (Sandwich),249.58,8.74,Weight Gain,Yes,Indian
+Chicken walnut sandwich (Chicken aur akhrot ke sandwich),Non-Veg,Fast Food (Sandwich),285.78,12.58,Weight Gain,Yes,International
+Rolled sandwich,Veg,Fast Food (Sandwich),293.07,6.45,Weight Gain,Yes,International
+Ribbon sandwich,Veg,Fast Food (Sandwich),239.26,6.26,Weight Gain,Yes,International
+Checker board sandwich,Veg,Fast Food (Sandwich),348.37,7.37,Weight Gain,Yes,International
+Submarine sandwich,Veg,Fast Food (Sandwich),216.92,6.09,Weight Gain,Yes,International
+Cheese open sandwich,Veg,Fast Food (Sandwich),274.07,9.84,Weight Gain,Yes,International
+Sunset and sunrise open sandwich,Veg,Fast Food (Sandwich),241.31,8.58,Weight Gain,Yes,International
+Danish luncheon sandwich,Veg,Fast Food (Sandwich),193.82,9.03,Maintain,Yes,International
+Chicken and corn open sandwich,Non-Veg,Fast Food (Sandwich),188.16,8.63,Maintain,Yes,International
+Chocolate sponge cake,Veg,Dessert,239.86,9.13,Weight Gain,No,International
+Chocolate swiss roll,Veg,Other,306.08,6.01,Weight Gain,Yes,International
+Lemon curd filling,Veg,Other,225.62,3.43,Weight Gain,No,International
+Jam filling,Veg,Other,184.62,0,Maintain,No,International
+Chocolate pastry,Veg,Dessert,243.37,7.05,Weight Gain,No,International
+Assorted pastry,Veg,Dessert,230.74,6.78,Weight Gain,No,International
+Orange gateau,Veg,Beverage,178.05,4.78,Maintain,No,International
+Black forest gateau,Veg,Beverage,217.82,5.94,Weight Gain,No,International
+Lemon cake,Veg,Dessert,373.85,5.29,Weight Gain,No,International
+Dundee cake,Veg,Dessert,396.62,7.78,Weight Gain,No,International
+Victorian sandwich cake,Veg,Dessert,373.09,5.18,Weight Gain,Yes,International
+Chocolate eggless cake,Non-Veg,Dessert,312.01,6.66,Weight Gain,No,International
+Orange eggless cake,Non-Veg,Dessert,355.62,7.16,Weight Gain,No,International
+Chocolate glace icing,Veg,Icing,436.29,3.22,Weight Gain,No,International
+Butter icing,Veg,Icing,500.72,0.19,Weight Gain,No,International
+Chocolate butter icing,Veg,Icing,469.59,3.21,Weight Gain,No,International
+Almond biscuit (Badam ke biscuit),Veg,Snack(Bakery),407.74,6.25,Weight Gain,No,Western
+Orange biscuit,Veg,Snack(Bakery),354.78,3.63,Weight Gain,No,Western
+Gingerman biscuit,Veg,Snack(Bakery),357.43,6.26,Weight Gain,No,Western
+Coffee drops,Veg,Beverage,443.07,7.57,Weight Gain,No,International
+Christmas biscuit,Veg,Snack(Bakery),406.07,5.67,Weight Gain,No,Western
+Christmas wreath biscuit,Veg,Snack(Bakery),386.05,5.43,Weight Gain,No,Western
+Christmas bell biscuit,Veg,Snack(Bakery),404.85,5.66,Weight Gain,No,Western
+Christmas star biscuit,Veg,Snack(Bakery),392.03,3.54,Weight Gain,No,Western
+Christmas tree biscuit,Veg,Snack(Bakery),385.63,5.43,Weight Gain,No,Western
+Chocolate cream shells,Veg,Snack(Bakery),427.17,5.1,Weight Gain,No,International
+Jelly biscuit,Veg,Snack(Bakery),404.61,4.23,Weight Gain,No,Western
+Cherry and walnut cookies,Veg,Snack(Bakery),422.6,5.63,Weight Gain,No,Western
+Cheese straws,Veg,Snack(Bakery),382,9.83,Weight Gain,No,International
+Butterfly biscuit,Veg,Snack(Bakery),341.45,9.98,Weight Gain,No,Western
+Flan pastry,Veg,Dessert,445.8,6.72,Weight Gain,No,International
+Fruit flan,Veg,Dessert,261.35,3.3,Weight Gain,No,International
+Orange cream flan,Veg,Dessert,280.28,4.73,Weight Gain,No,International
+Fruit puree tart,Veg,Dessert,286.5,3.35,Weight Gain,No,Western
+Apple banana pie,Veg,Dessert,243.99,3.13,Weight Gain,No,Western
+Lemon chiffon pie,Veg,Dessert,259.31,4.88,Weight Gain,No,Western
+Orange chiffon pie,Veg,Dessert,207.57,3.89,Weight Gain,No,Western
+Cream buns,Veg,Dessert,215.74,4.45,Weight Gain,No,International
+Savoury puffs,Veg,Dessert,190.79,9.51,Maintain,No,International
+Choux swans,Veg,Dessert,216.34,4.35,Weight Gain,No,International
+Potato aigrettes,Veg,Dessert,530.03,2.35,Weight Gain,No,International
+Cream horns,Veg,Dessert,408.23,3.42,Weight Gain,No,International
+Savoury cheese horns,Veg,Dessert,295.15,5.66,Weight Gain,No,International
+Paneer patties,Veg,Snack,338.58,7.6,Weight Gain,No,Indian
+Vegetable patties ,Veg,Snack,261.92,4.01,Weight Gain,No,International
+Pearl millet infant food (Bajra shishu aahaar),Veg,Snack,362.44,11.98,Weight Gain,No,International
+Sajina,Veg,Other,345.26,10.81,Weight Gain,No,International
+Cereal mix ,Veg,Grain-based (Meal),120.81,3.32,Maintain,No,International
+Pulse mix,Veg,Other,83.29,3.16,Weight Loss,No,International
+Shishu ahar,Veg,Other,93.37,2.61,Weight Loss,No,International
+Cereal pulse mix with amylase rice flour,Veg,Grain-based (Meal),151.57,4.27,Maintain,No,International
+Banana groundnut paste/puree,Veg,Other,213.19,4.27,Weight Gain,No,International
+Rice dal porridge (Chawal dal ki khichdi/khichri),Veg,Grain-based (Meal),383.33,10.8,Weight Gain,No,Indian
+Lentils and semolina porridge (Dal suji porridge/daliya),Veg,Grain-based (Meal),117.29,3.26,Maintain,No,Indian
+Spinach khichri (Palak khichri/khichdi),Veg,Other,102.18,3.43,Maintain,No,International
+Vegetable mix,Veg,Other,174.21,4.7,Maintain,No,International
+Lentils and wheat porridge (Dal wheat porridge/daliya ),Veg,Grain-based (Meal),52.54,2.71,Weight Loss,No,Indian
+Maize porridge,Veg,Grain-based (Meal),89.57,2.14,Weight Loss,No,International
+Spinach peanut burfi (Palak aur mungfali ki burfi),Veg,Dessert/Sweet Dish,105.37,3.36,Maintain,No,International
+Split bengal gram burfi/fudge (Channa dal burfi),Veg,Dessert/Sweet Dish,287.36,4.65,Weight Gain,No,Indian
+Chickpea flour cookies (Sweet besan rounds/cookies),Veg,Dessert,207.01,4.29,Weight Gain,No,Western
+Pearl millet mathri (Bajra mathri),Veg,Snack,785.08,1.82,Weight Gain,No,International
+Sesame biscuit (Til ke biscuit),Veg,Snack,424.03,8.27,Weight Gain,No,Western
+Fermented bengal gram vada (Khameerikrit/Ufna hua channa dal ka vada),Veg,Snack,657.57,4.05,Weight Gain,No,Indian
+Poshtik namak paras,Veg,Snack,613.39,6.49,Weight Gain,No,International
+Soya chikki,Veg,Snack,423.7,7.18,Weight Gain,No,International
+Besan bathua chilla/cheela,Veg,Breakfast,373.82,11.48,Weight Gain,No,Indian
+Wheat flour and nuts ladoos (Atta nuts ladoos),Veg,Dessert/Sweet Dish,391.9,9.46,Weight Gain,No,International
+Gram flour and semolina dhokla (Besan suji dhokla),Veg,Snack(Bakery),198.91,8.52,Maintain,No,International
+Atta dal burfi ,Veg,Dessert/Sweet Dish,298.8,6.66,Weight Gain,No,Indian
+Soya roti,Veg,Grain-based (Meal),283.96,9.18,Weight Gain,No,Indian
+Poshtik khichdi/khichri,Veg,Other,93.37,3.04,Weight Loss,No,International
+Namkeen daliya,Veg,Other,295.11,8.29,Weight Gain,No,Indian
+Sprouts upma ,Veg,Other,316.25,9.5,Weight Gain,No,International
+Semolina idli (Suji/Rava idli),Veg,Other,206.39,9.34,Weight Gain,No,Indian
+Poshtik chilla/cheela,Veg,Other,159.53,4.85,Maintain,No,Indian
+Stuffed bittergourd (dry) (Bharwa karela),Veg,Other,217.65,1.29,Weight Gain,No,International
+Cauliflower potato canjee,Veg,Other,16.79,0.57,Weight Loss,No,International
+Creamed spinach,Veg,Other,96.91,5.18,Weight Loss,No,International
+Mango milkshake with ice cream (Aam milkshake ice cream�ke�saath),Veg,Beverage,68.35,1.93,Weight Loss,No,International
+Pineapple milkshake with ice cream (Ananas milkshake ice cream�ke�saath),Veg,Beverage,68.49,1.93,Weight Loss,No,International
+Orange milkshake with ice cream (Narangi milkshake ice cream�ke�saath),Veg,Beverage,67.82,1.95,Weight Loss,No,International
+Woodapple juice (Bel ka sharbat),Veg,Beverage,34.18,0.63,Weight Loss,No,International
+Sattu drink,Veg,Beverage,23.38,0.56,Weight Loss,No,International
+Apple and honey sorbet (Seb aur shehad ka sharbat),Veg,Other,121.3,0.15,Maintain,No,International
+Thandai,Veg,Other,101.18,3.59,Maintain,No,International
+Cucumber sharbat (Kheere ka sharbat),Veg,Other,27.28,0.26,Weight Loss,No,International
+Apple oats chia seed smoothie,Veg,Other,85.64,3.49,Weight Loss,No,International
+Nannari sharbat,Veg,Other,88.79,0.01,Weight Loss,No,International
+Semolina milk drink (Thari kanji),Veg,Beverage,44.16,0.98,Weight Loss,No,Indian
+Saffron milk (Kesariya doodh),Veg,Other,102.18,3.17,Maintain,No,International
+Black rice kheer (Chak-hao kheer),Veg,Grain-based (Meal),147.94,4.37,Maintain,No,International
+Coconut kheer (Nariyal ki kheer),Veg,Other,162.61,3.4,Maintain,No,International
+Apple sago payasam (Seb aur sabudana ki kheer),Veg,Other,136.5,3.13,Maintain,No,International
+Kesari bath,Veg,Other,244.57,2.4,Weight Gain,No,International
+Putharekulu,Veg,Other,318.3,3.66,Weight Gain,No,International
+Mango malpua,Veg,Other,334.64,1.65,Weight Gain,No,International
+Mango vanilla custard,Veg,Other,147.63,3.43,Maintain,No,Western
+Kiwi granola pudding,Veg,Other,280.99,5.6,Weight Gain,No,International
+Oats burfi,Veg,Other,425.19,8.89,Weight Gain,No,International
+Lotus seed halwa (Kamal gattay ka halwa),Veg,Other,370.55,7.79,Weight Gain,No,Indian
+Amaranth ladoo (Rajgira ladoo),Veg,Other,454.15,10.12,Weight Gain,No,International
+Chhena poda,Veg,Other,344.57,13.68,Weight Gain,No,International
+Sweet couscous dessert,Veg,Dessert,196.2,3.81,Maintain,No,International
+Sweetened yogurt (Shrikhand),Veg,Dessert,107.18,5.27,Maintain,No,International
+Thickened sweetened milk (Rabri),Veg,Dessert,102.79,3.52,Maintain,No,International
+Gram flour halwa (Besan halwa),Veg,Other,276.79,5.88,Weight Gain,No,Indian
+Prawn sandwich,Non-Veg,Fast Food (Sandwich),169.65,10.36,Maintain,Yes,International
+Watercress sandwich,Veg,Fast Food (Sandwich),229.42,5.17,Weight Gain,Yes,International
+Fish sandwich ,Non-Veg,Fast Food (Sandwich),150.2,4.72,Maintain,Yes,International
+Kidney bean sandwich with cottage cheese,Veg,Fast Food (Sandwich),176.64,9.85,Maintain,Yes,International
+Finger millet biscuit (Ragi biscuit),Veg,Other,458.56,4.03,Weight Gain,No,Western
+Buttermilk biscuit,Veg,Other,322.54,5.76,Weight Gain,No,Western
+Lemon cookies,Veg,Other,394.48,5.63,Weight Gain,No,Western
+Sweet potato biscuit (Shakarkand ke biscuit),Veg,Dessert,296.4,5.14,Weight Gain,No,Western
+Raspberry shortbread cookies,Veg,Other,441.12,3,Weight Gain,No,Western
+Pumpkin cookies ,Veg,Other,218.4,2.51,Weight Gain,No,Western
+Greenpea cookies,Veg,Other,159.42,6.53,Maintain,No,Western
+Sunflower cookies,Veg,Other,520.62,9.49,Weight Gain,No,Western
+Cardamom cookies (Elaichi cookies),Veg,Other,400.49,5.1,Weight Gain,No,Western
+Hazelnut cookies,Veg,Other,493.32,6.25,Weight Gain,No,Western
+Milk cookies,Veg,Other,459.43,10.49,Weight Gain,No,Western
+Cranberry cookies,Veg,Other,272.48,3.92,Weight Gain,No,Western
+Olive biscuit,Veg,Other,438.29,3.2,Weight Gain,No,Western
+Tutti fruitti biscuit,Veg,Other,420.78,5.21,Weight Gain,No,Western
+Peach blueberry preserves,Veg,Other,177.38,0.53,Maintain,No,International
+Pear preserves (Naashpati ka murabba),Veg,Other,101.24,0.25,Maintain,No,International
+Starfruit preserves ,Veg,Other,128.93,0.24,Maintain,No,International
+Gooseberry pickle (Amla ka achaar),Veg,Other,278.58,1.55,Weight Gain,No,International
+Lotus stem pickle (Kamal kakdi ka achar),Veg,Other,102.69,1.44,Maintain,No,International
+Date pickle (Khajoor ka achaar),Veg,Other,182.29,1.68,Maintain,No,International
+Garlic pickle (Lahasun ka achar),Veg,Other,413.62,3.72,Weight Gain,No,International
+Fermented bamboo shoot pickle (Mesu pickle),Veg,Other,59.83,1.58,Weight Loss,No,International
+Sweet peach pickle (Aadoo ka achaar),Veg,Dessert,144.64,0.46,Maintain,No,International
+Pickled mustard greens ,Veg,Other,13.12,1.51,Weight Loss,No,International
+Small onion pickle ,Veg,Other,16.86,1.65,Weight Loss,No,International
+Green tomato pickle (Haray tamatar ka achaar),Veg,Other,193.26,1.23,Maintain,No,International
+Pickled cabbage ,Veg,Other,13.69,0.39,Weight Loss,No,International
+Coconut pickle (Nariyal ka aachar),Veg,Other,517.26,3.02,Weight Gain,No,International
+Potato pickle (Aloo ka achaar),Veg,Other,369.14,2.07,Weight Gain,No,International
+Mango murabba candy,Veg,Other,293.35,0.27,Weight Gain,No,International
+Afghani chicken,Non-Veg,Protein-rich,151.51,15.66,Muscle Gain,No,International
+Fish orly,Non-Veg,Protein-rich,563.7,5.87,Weight Gain,No,International
+Hariyali Fish Tikka,Non-Veg,Protein-rich,150.24,14.01,Maintain,No,International
+Chicken manchurian,Non-Veg,Protein-rich,142.34,9.53,Maintain,No,International
+Handi chicken,Non-Veg,Protein-rich,166.02,12.32,Maintain,No,International
+Lemon chicken,Non-Veg,Protein-rich,169.79,20.2,Muscle Gain,No,International
+Lemon butter fish,Non-Veg,Protein-rich,160.25,16.38,Muscle Gain,No,International
+Baked eggs in tomato sauce,Non-Veg,Protein-rich,80.05,4.92,Weight Loss,No,International
+Egg in a pepper,Non-Veg,Protein-rich,128.78,12.64,Maintain,No,International
+Spinach mushroom scrambled egg (Palak mushroom bhurji),Non-Veg,Protein-rich,158.85,13.28,Maintain,No,International
+Corn omelette/omlet,Veg,Other,166.93,11.37,Maintain,No,International
+Cajun chicken,Non-Veg,Protein-rich,184.94,12.69,Maintain,No,International
+Paaner do pyaza,Veg,Other,127.7,4.22,Maintain,No,International
+Cabbage manchurian (Pattagobhi manchurian),Veg,Other,224.26,0.64,Weight Gain,No,International
+Gobi 65,Veg,Other,278.29,0.56,Weight Gain,No,International
+Paneer lababdar,Veg,Other,105.48,3.98,Maintain,No,Indian
+Roasted cauliflower steak,Veg,Beverage,78.68,2.05,Weight Loss,No,International
+Sauteed radishes with green beans,Veg,Other,94.32,2.41,Weight Loss,No,International
+Garlic chutney/Poondu chutney (Lahasun ki chutney),Veg,Other,255.51,3.34,Weight Gain,No,Indian
+Schezwan chutney,Veg,Other,205.19,3.33,Weight Gain,No,Indian
+Onion chutney (Pyaaz ki chutney/Vengaya chutney),Veg,Other,143.94,2.97,Maintain,No,Indian
+Dates chutney (Khajoor ki chutney),Veg,Other,103.57,1.07,Maintain,No,Indian
+Chicken salad,Non-Veg,Protein-rich,338.19,15.33,Muscle Gain,No,International
+Macaroni salad,Veg,Other,262.19,5.02,Weight Gain,No,Continental
+Cabbage raita (Pattagobhi raita),Veg,Other,84.84,3.24,Weight Loss,No,International
+Pomegranate raita (Anaar ka raita),Veg,Other,72.64,4.05,Weight Loss,No,International
+Onion raita (Pyaaz ka raita),Veg,Other,71.56,4.86,Weight Loss,No,International
+Green chilli raita (Hari mirch ka raita),Veg,Other,77.13,5.58,Weight Loss,No,International
+Kale salad,Veg,Other,177.71,4.86,Maintain,No,International
+Spinach and paneer souffle ,Veg,Other,186.19,7.56,Maintain,No,Indian
+Masala souffle ,Veg,Other,123.51,6.38,Maintain,No,Continental
+Chicken and cheese souffle,Non-Veg,Protein-rich,182.35,9.07,Maintain,No,Continental
+Tamarind chutney (Chintapandu pachadi/Puli chutney),Veg,Other,109.15,0.88,Maintain,No,Indian
+Pav bhaji masala,Veg,Fast Food (Sandwich),230.47,9.13,Weight Gain,No,International
+Green chutney,Veg,Other,79.42,5.42,Weight Loss,No,Indian
+Sago khitchdi/khichri (Sabudana khitchdi/khichri),Veg,Other,187.16,2.72,Maintain,No,International
+Gram flour chilla/cheela (Besan chilla/cheela),Veg,Other,135.93,7.8,Maintain,No,Indian
+Vegetable namkeen jave,Veg,Other,112.23,2.93,Maintain,No,International
+Khakhra,Veg,Other,178.5,4.78,Maintain,No,International
+Moong bean dosa (Pesarattu),Veg,Other,285.96,12.32,Weight Gain,No,Indian
+Methi thepla,Veg,Other,346.16,8.98,Weight Gain,No,International
+Rice puttu (Ari puttu),Veg,Grain-based (Meal),81.98,1.26,Weight Loss,No,International
+Buckwheat pancake (Khura),Veg,Dessert,263.3,2.91,Weight Gain,No,Western
+Quinoa khichdi/khichri,Veg,Other,64.01,3.18,Weight Loss,No,International
+Khakhra chaat,Veg,Other,358.66,4.52,Weight Gain,No,International
+Banana appam,Veg,Other,469.81,1.17,Weight Gain,No,International
+Veg manchurian,Veg,Other,585.64,0.89,Weight Gain,No,International
+Pav bhaji,Veg,Fast Food (Sandwich),96.53,2.66,Weight Loss,No,International
+Rice murukku,Veg,Grain-based (Meal),593.99,5.41,Weight Gain,No,International
+Bhel puri ,Veg,Other,509.89,3.52,Weight Gain,No,International
+Semolina dhokla (Suji/Rava dhokla),Veg,Other,194.91,5.44,Maintain,No,International
+Spicy corn chaat ,Veg,Other,479.8,4.61,Weight Gain,No,International
+Jackfruit fritters (Ponsa mulik/Kathal ka pakora),Veg,Other,597.79,2.34,Weight Gain,No,International
+Banana chips (Kele ke chips),Veg,Other,665.67,0.37,Weight Gain,Yes,International
+Wheat cake,Veg,Dessert,314.63,4.79,Weight Gain,No,International
+Mango cheesecake,Veg,Dessert,152.46,2.39,Maintain,No,International
+Carrot cake (Gajar ka cake),Veg,Dessert,255.59,5.6,Weight Gain,No,International
+Semolina cake (Suji/Rava cake),Veg,Dessert,374.14,6.58,Weight Gain,No,International
+Finger millet cake (Ragi cake),Veg,Dessert,279.46,3.96,Weight Gain,No,International
+Honey cake,Veg,Dessert,333.59,3.08,Weight Gain,No,International
+Almond cardamom cake (Badam elaichi cake),Veg,Dessert,356.35,7.18,Weight Gain,No,International
+Tutti frutti cake,Veg,Dessert,347.72,4.49,Weight Gain,No,International
+Ham and Bean soup,Veg,Soup (Light Meal),96.04,10.61,Weight Loss,No,International
+Whey soup,Veg,Soup (Light Meal),68.91,3.45,Weight Loss,No,International
+Bottle gourd soup (Ghiya/Lauki soup),Veg,Soup (Light Meal),23.05,0.45,Weight Loss,No,International
+Baked potato soup,Veg,Soup (Light Meal),147.05,5.73,Maintain,No,International
+Pumpkin soup,Veg,Soup (Light Meal),40.05,0.47,Weight Loss,No,International
+Sweet corn soup,Veg,Dessert,32.25,0.99,Weight Loss,No,International
+Paneer soup,Veg,Soup (Light Meal),47.85,3.22,Weight Loss,No,Indian
+Curried Cauliflower soup,Veg,Soup (Light Meal),37.32,6.72,Weight Loss,No,International
+Millet soup,Veg,Soup (Light Meal),55.99,11.26,Weight Loss,No,International
+Lemon coriander soup,Veg,Soup (Light Meal),108.06,2.27,Maintain,No,International
+Garlic soup,Veg,Soup (Light Meal),194.86,2.38,Maintain,No,International
+Dal makhani,Veg,Other,74.04,3.32,Weight Loss,No,Indian
+Dalma,Veg,Other,118.93,4.91,Maintain,No,Indian
+Split bengal gram dal (Channa dal),Veg,Other,99.67,4.15,Weight Loss,No,Indian
+Horsegram dal (Kulthi dal) ,Veg,Other,55.65,2.91,Weight Loss,No,Indian
+Panchmel dal,Veg,Other,111.22,4.63,Maintain,No,Indian
+Dal dhokli,Veg,Other,68.74,2.96,Weight Loss,No,Indian
+Gujarati handvo ,Veg,Other,207.09,8.24,Weight Gain,No,International
+Sev (Omapodi/Karapusa),Veg,Other,609.14,5.12,Weight Gain,No,International
+Papdi,Veg,Other,708.96,1.83,Weight Gain,No,International
+Jowar dosa,Veg,Other,294.35,8.5,Weight Gain,No,Indian
+Bread roll,Veg,Other,435.46,2.85,Weight Gain,Yes,International
+Soya seekh kebab,Veg,Other,115.05,5.4,Maintain,No,International
+Classic seasoned black beans,Veg,Other,28.78,8.01,Weight Loss,No,International
+Maa chaane ki dal,Veg,Other,344.67,19.8,Muscle Gain,No,Indian
+Garlic chickpea soup (Lahasun aur chane ka shoraba),Veg,Soup (Light Meal),89.53,4.45,Weight Loss,No,International
+White sauce (thin),Veg,Condiment,115.17,3.31,Maintain,No,International
+White sauce (medium),Veg,Condiment,151.27,3.36,Maintain,No,International
+White sauce (thick),Veg,Condiment,209.69,3.43,Weight Gain,No,International
+Cheese sauce,Veg,Condiment,194.76,7.68,Maintain,No,International
+Egg sauce,Non-Veg,Condiment,146.85,5.97,Maintain,No,International
+Mushroom sauce,Veg,Condiment,137.56,3.39,Maintain,No,International
+Mustard sauce,Veg,Condiment,158.58,3.98,Maintain,No,International
+Brown sauce,Veg,Condiment,109.18,11.92,Maintain,No,International
+Classic italian pasta,Veg,Other,42.12,0.57,Weight Loss,Yes,International
+Pasta spinach sauce,Veg,Condiment,85.46,1.76,Weight Loss,Yes,International
+Pasta cheese sauce,Veg,Condiment,149.26,4.33,Maintain,Yes,International
+Mayonnaise,Veg,Other,774.86,1.86,Weight Gain,No,International
+Low calorie quick mayonnaise,Veg,Other,242.89,1.41,Weight Gain,No,International
+Thousand island dressing,Veg,Other,407.87,1.37,Weight Gain,No,International
+Curd dip,Veg,Other,79.95,5.04,Weight Loss,No,International
+Short crust pastry,Veg,Dessert,422.1,6.11,Weight Gain,No,International
+Choux pastry,Veg,Dessert,222.37,5.55,Weight Gain,No,International
+Flaky pastry,Veg,Dessert,443.94,4.69,Weight Gain,No,International
+Sponge cake ,Veg,Dessert,253.77,9.18,Weight Gain,No,International
+Glace icing,Veg,Icing,323.51,0.01,Weight Gain,No,International
+Royal icing,Veg,Icing,332.58,1.74,Weight Gain,No,International
+American frosting,Veg,Icing,257.57,1.05,Weight Gain,No,International
+Gum icing,Veg,Icing,223.07,5.94,Weight Gain,No,International
+Channa murmura premix,Veg,Other,339.09,10.59,Weight Gain,No,International
+Cracked wheat and green gram dal premix (Dalia moong dal premix),Veg,Light Meal,362.16,15.89,Muscle Gain,No,Indian
+Rice flakes and roasted channa ,Veg,Grain-based (Meal),333.4,10.57,Weight Gain,No,International
+Spinach soup in milk ,Veg,Soup (Light Meal),56.72,2.89,Weight Loss,No,International
+Vegetable soup,Veg,Soup (Light Meal),55.21,2.22,Weight Loss,No,International
+Mashed banana with milk,Veg,Beverage,95.43,2.51,Weight Loss,No,International
+Poha with curd (Poha aur dahi),Veg,Breakfast,173.32,6.01,Maintain,No,International
+Potato with curd,Veg,Breakfast,73.18,3.19,Weight Loss,No,International
+Sweet wheat porridge (Sweet dalia),Veg,Dessert,140.66,5.11,Maintain,No,Indian
+Vegetable khichdi/khichri,Veg,Main Course,143.17,5.61,Maintain,No,International
+Moong dal mixture,Veg,Main Course,158.84,4.62,Maintain,No,Indian
+Cracked wheat khichri/khichdi (Dalia khichri/khichdi),Veg,Main Course,167.45,7.56,Maintain,No,Indian
+Stewed apple,Veg,Dessert,91.93,0.17,Weight Loss,No,International
+Lemon squash (Nimbu ka squash),Veg,Beverage,184.56,0.15,Maintain,No,International
+Orange squash (Santre ka squash),Veg,Beverage,193.26,0.22,Maintain,No,International
+Lichi squash,Veg,Beverage,198.33,0.3,Maintain,No,International
+Mango squash (Aam ka squash),Veg,Beverage,194.66,0.17,Maintain,No,International
+Pineapple squash (Ananas ka squash),Veg,Beverage,195.02,0.16,Maintain,No,International
+Lemon and ginger squash (Nimbu aur adrak ka squash),Veg,Beverage,170.34,0.54,Maintain,No,International
+Apple jam (Seb ka murabba),Veg,Other,188.79,0.14,Maintain,No,International
+Plum jam (Aloo bukhara jam),Veg,Other,178.89,0.31,Maintain,No,International
+Pineapple jam ,Veg,Other,149.18,0.32,Maintain,No,International
+Guava jelly (Amrood ki jelly),Veg,Other,115.74,1.11,Maintain,No,International
+Orange marmalade (Santray ka murabba),Veg,Other,104.17,0.66,Maintain,No,International
+Carrot murabba (Gajar ka murabba),Veg,Other,175.24,0.32,Maintain,No,International
+Gooseberry marmalade (Amla murabba),Veg,Other,123.16,0.14,Maintain,No,International
+Ginger candy (Adrak ki candy),Veg,Other,195.71,0.69,Maintain,No,International
+Mango pickle (Aam ka achaar),Veg,Other,192.12,1.6,Maintain,No,International
+Mixed vegetable pickle (Sabziyoon ka achaar),Veg,Other,211.2,1.9,Weight Gain,No,International
+Sweet lemon pickle (Neembu ka meetha achaar),Veg,Dessert,69.54,1.22,Weight Loss,No,International
+Plum chutney (Aloo bukhara ki chutney),Veg,Other,177.11,0.47,Maintain,No,Indian
+Raw mango chutney (Kachhe aam/Kairi ki chutney),Veg,Other,193.13,0.51,Maintain,No,Indian
+Tomato sauce,Veg,Condiment,34.33,0.81,Weight Loss,No,International
+Tomato puree,Veg,Condiment,20.62,0.75,Weight Loss,No,International
+Garam masala,Veg,Spices,254.21,9.89,Weight Gain,No,International
+Chat masala,Veg,Spices,222.58,8.19,Weight Gain,No,International
+Kashmiri masala,Veg,Spices,389.02,8.26,Weight Gain,No,International
+Rasam powder (Rasam masala),Veg,Spices,267.96,12.04,Weight Gain,No,Indian
+Sambar powder (Sambar masala),Veg,Spices,297.46,12.5,Weight Gain,No,International
+Tartare sauce,Veg,Condiment,610.93,1.44,Weight Gain,No,Western
+Barbeque sauce,Veg,Condiment,121.93,0.96,Maintain,No,International
+Bread sauce,Veg,Condiment,111.04,3.46,Maintain,No,International
+Green chilli sauce,Veg,Condiment,46.06,1.25,Weight Loss,No,International
+Home made plain noodles,Veg,Other,238.78,6.21,Weight Gain,Yes,International
+Dal moong,Veg,Other,43.69,2.2,Weight Loss,No,Indian
+Cumin seeds baghar (Jeera baghar/tadka),Veg,Condiment,736.81,3.34,Weight Gain,No,International
+Onion tomato baghar (Pyaaz tamatar ka tadka),Veg,Condiment,137.52,1.26,Maintain,No,International
+Mustard seeds baghar (Mustard seed tadka),Veg,Condiment,552.59,4.73,Weight Gain,No,International
+Hot cherry sauce,Veg,Condiment,252.74,0.13,Weight Gain,No,International
+Apple jelly (Seb ki jelly),Veg,Condiment,152.13,0.1,Maintain,No,International
+Marmalade (Murabba),Veg,Condiment,143.76,0.23,Maintain,No,International
+Plum squash (Aloo bukhara squash),Veg,Condiment,211.17,0.16,Weight Gain,No,International
+Lemon green chilli pickle (Nimboo aur hari mirch ka achaar),Veg,Condiment,14.07,0.85,Weight Loss,No,International
+Brinjal pickle (Baingan ka achaar),Veg,Condiment,139.01,2.24,Maintain,No,International
+Sweet and sour tomato pickle (Khatta meetha tamatar ka achaar),Veg,Dessert,60.88,1.26,Weight Loss,No,International
+Jhatpat achar with carrot (Jhatpat achaar gajar ke saath),Veg,Condiment,91.21,1.98,Weight Loss,No,International
+Tomato chutney (Tamatar ki chutney),Veg,Condiment,176.07,0.97,Maintain,No,Indian
+Tomato ketchup,Veg,Condiment,33.07,0.91,Weight Loss,No,International
+Bengal 5 Spice Blend (Panch Phoran),Veg,Spices,289.79,18.26,Muscle Gain,No,International

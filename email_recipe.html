@@ -1,0 +1,206 @@
+{% extends "layout.html" %}
+
+{% block extra_css %}
+<style>
+  /* 🌿 ANN Green Theme */
+  :root {
+    --green-50: #f0fdf4;
+    --green-100: #dcfce7;
+    --green-200: #bbf7d0;
+    --green-500: #22c55e;
+    --green-600: #16a34a;
+    --emerald-600: #059669;
+    --text-dark: #064e3b;
+  }
+
+  body {
+    font-family: "Inter", sans-serif;
+    background: linear-gradient(135deg, var(--green-50), #ecfdf5, #f0fdf4);
+    color: var(--text-dark);
+  }
+
+  /* 🌿 Center Content */
+  .content-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: -90px;
+    padding: 20px;
+    margin-left: 50px;
+  }
+
+  h3 {
+    color: var(--emerald-600);
+    font-weight: 800;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+
+  /* 🌿 Recipe Card */
+  .recipe-card {
+    background: #ffffffee;
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    border: 1px solid var(--green-100);
+    box-shadow: 0 8px 24px rgba(22, 101, 52, 0.08);
+    padding: 24px 28px;
+    margin-bottom: 24px;
+    width: 100%;
+    max-width: 800px;
+    transition: all 0.3s ease;
+    animation: fadeUp 0.6s ease;
+  }
+
+  .recipe-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(22, 101, 52, 0.12);
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .recipe-card h5 {
+    color: var(--green-600);
+    font-weight: 700;
+  }
+
+  .recipe-card small {
+    color: #6b7280;
+  }
+
+  /* 🌿 Recipe Text */
+  .recipe-content {
+    background: var(--green-50);
+    border-radius: 10px;
+    padding: 12px 15px;
+    white-space: pre-wrap;
+    overflow: hidden;
+    max-height: 100px;
+    transition: max-height 0.5s ease;
+    border: 1px solid var(--green-100);
+  }
+
+  .recipe-content.expanded {
+    max-height: 1000px;
+  }
+
+  /* 🌿 Buttons */
+  .toggle-btn {
+    color: var(--emerald-600);
+    background: none;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .toggle-btn:hover {
+    color: var(--green-600);
+    text-decoration: underline;
+  }
+
+  .btn-outline-success {
+    border: 2px solid var(--green-500);
+    color: var(--green-600);
+    background: transparent;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+
+  .btn-outline-success:hover {
+    background: var(--green-500);
+    color: #fff;
+    transform: translateY(-2px);
+  }
+
+  .btn-outline-danger {
+    border: 2px solid #dc2626;
+    color: #dc2626;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+
+  .btn-outline-danger:hover {
+    background-color: #dc2626;
+    color: white;
+    transform: translateY(-2px);
+  }
+
+  .no-recipes {
+    color: #64748b;
+    margin-top: 60px;
+    text-align: center;
+    font-size: 1.1rem;
+    font-style: italic;
+  }
+
+  /* 🌿 Button Group */
+  .btn-group-custom {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+  }
+
+  @media (max-width: 768px) {
+    .recipe-card {
+      padding: 18px;
+    }
+  }
+</style>
+{% endblock %}
+
+{% block body %}
+<div class="content-area">
+  <h3>🍴 Your Saved Recipes</h3>
+
+  {% if recipes %}
+    {% for recipe in recipes %}
+      <div class="recipe-card">
+        <h5>{{ recipe.title }}</h5>
+        <p class="text-muted small">📅 Saved on {{ recipe.created_at }}</p>
+
+        <div id="recipe-{{ recipe.id }}" class="recipe-content">
+          {{ recipe.content }}
+        </div>
+
+        {% if recipe.calories %}
+        <p class="mt-2"><strong>🔥 Calories:</strong> {{ recipe.calories }}</p>
+        {% endif %}
+
+        <!-- Buttons -->
+        <div class="btn-group-custom">
+          <button class="toggle-btn" onclick="toggleRecipe({{ recipe.id }})">
+            👁️ View Full Recipe
+          </button>
+
+          <form method="POST" action="/email_recipe">
+            <input type="hidden" name="recipe_text" value="{{ recipe.title }}\n\n{{ recipe.content }}">
+            <button type="submit" class="btn btn-outline-success btn-sm">📧 Email Recipe</button>
+          </form>
+
+          <form method="POST" action="/unsave_recipe/{{ recipe.id }}">
+            <button type="submit" class="btn btn-outline-danger btn-sm">🗑️ Unsave</button>
+          </form>
+        </div>
+      </div>
+    {% endfor %}
+  {% else %}
+    <p class="no-recipes">You haven’t saved any recipes yet. Start cooking something delicious today! 🥗</p>
+  {% endif %}
+</div>
+
+<script>
+function toggleRecipe(id) {
+  const recipe = document.getElementById(`recipe-${id}`);
+  const btn = event.target;
+
+  recipe.classList.toggle("expanded");
+  btn.textContent = recipe.classList.contains("expanded")
+    ? "🔽 Hide Recipe"
+    : "👁️ View Full Recipe";
+}
+</script>
+{% endblock %}
